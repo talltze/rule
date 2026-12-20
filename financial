@@ -27,3 +27,8 @@ DOMAIN-SUFFIX,zabank.com
 # === Wise ===
 DOMAIN-SUFFIX,wise.com
 DOMAIN-SUFFIX,transferwise.com
+
+# === PinDuoDuo ===
+IP-CIDR,119.28.206.151
+IP-CIDR,43.135.65.163
+IP-CIDR,43.135.84.199
