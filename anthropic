@@ -26,4 +26,4 @@ DOMAIN,cdn.usefathom.com
 # --- 4. Cloudflare Turnstile 人机校验（按需保留）---
 # 若网页/App 反复弹出人机验证，保持启用；
 # 若与你其他走非美区节点的 Cloudflare 网站冲突，可注释掉此行
-DOMAIN,challenges.cloudflare.com
+# DOMAIN,challenges.cloudflare.com
