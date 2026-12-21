@@ -1,0 +1,54 @@
+# NAME: PayPal
+# DESCRIPTION: PayPal 核心、静态资源、Braintree/Fastlane 结账网关、反欺诈与旗下支付生态
+# UPDATED: 2026-12
+# NOTE: 建议放在 AdBlock 与 Cloudflare 规则上方，避免反欺诈脚本被拦截或 IP 撕裂
+
+# === 1. PayPal 核心主站、资源与通信 ===
+DOMAIN-SUFFIX,paypal.com
+DOMAIN-SUFFIX,paypalobjects.com
+DOMAIN-SUFFIX,paypal.me
+DOMAIN-SUFFIX,pypl.com
+DOMAIN-SUFFIX,paypal.cn
+DOMAIN-SUFFIX,paypal.com.hk
+DOMAIN-SUFFIX,paypal.com.cn
+DOMAIN-SUFFIX,paypal.co.uk
+DOMAIN-SUFFIX,paypal.com.sg
+DOMAIN-SUFFIX,paypal.com.au
+DOMAIN-SUFFIX,paypal.ca
+DOMAIN-SUFFIX,paypal.eu
+DOMAIN-SUFFIX,paypal.net
+DOMAIN-SUFFIX,paypal.org
+DOMAIN-SUFFIX,paypalcorp.com
+DOMAIN-SUFFIX,paypal-corp.com
+DOMAIN-SUFFIX,paypal-communication.com
+DOMAIN-SUFFIX,paypal-mktg.com
+DOMAIN-SUFFIX,paypal-search.com
+DOMAIN-SUFFIX,paypal-status.com
+DOMAIN-SUFFIX,paypal-techsupport.com
+
+# === 2. 反欺诈、遥测与风控（务必与主站保持同一出口 IP）===
+DOMAIN-SUFFIX,paypalbeacon.com
+DOMAIN-SUFFIX,simility.com
+
+# === 3. Braintree / Fastlane 支付网关（大量海外网站内嵌 PayPal 结账必经）===
+DOMAIN-SUFFIX,braintreegateway.com
+DOMAIN-SUFFIX,braintree-api.com
+DOMAIN-SUFFIX,braintreepayments.com
+DOMAIN-SUFFIX,braintreepayments.org
+
+# === 4. PayPal 旗下关联支付服务（按需保留，不用可注释）===
+DOMAIN-SUFFIX,xoom.com
+DOMAIN-SUFFIX,venmo.com
+DOMAIN-SUFFIX,hyperwallet.com
+DOMAIN-SUFFIX,zettle.com
+DOMAIN-SUFFIX,izettle.com
+DOMAIN-SUFFIX,joinhoney.com
+DOMAIN-SUFFIX,paidy.com
+
+# === 5. 全地区后缀与附属域兜底 ===
+# 一行替代上百条小国后缀与 paypal-*.com 域名
+DOMAIN-KEYWORD,paypal
+
+# === 6. 3D Secure 银行卡验证框架（可选，默认注释以免误影响其他代理站结账）===
+# 如在 PayPal 绑卡或支付时 3DS 短信验证弹窗一直白屏，再取消此行注释
+# DOMAIN-SUFFIX,
