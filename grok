@@ -1,0 +1,28 @@
+# ==========================================
+# Grok / SpaceXSI (原 xAI) 分流规则（Loon .list 格式）
+# 建议绑定策略：美 / 日 / 新 / 台 纯净节点策略组（支持 UDP 以兼容语音模式）
+# ==========================================
+
+# --- 1. Grok 与原 xAI 核心域名（覆盖 API、静态资源、Imagine 媒体与 LiveKit 语音）---
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,x.ai
+
+# --- 2. SpaceXSI 统一账号认证与控制台 ---
+DOMAIN-SUFFIX,spacexsi.com
+
+# --- 3. 用户生成内容托管与共享账号生态 ---
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,grokipedia.com
+
+# --- 4. X 网页端内置 Grok 精确入口（不粗暴接管整个 x.com）---
+DOMAIN,grok.x.com
+
+# --- 5. Cloudflare Turnstile 人机验证（按需保留）---
+# 如果你的 OpenAI 或 Claude 规则里已经写了这一条，建议只保留在一个策略组中，避免冲突
+DOMAIN,challenges.cloudflare.com
+
+# --- 6. Grok Build (原 Cursor) 联动域名（可选，不用可保持注释）---
+# DOMAIN-SUFFIX,cursor.sh
+# DOMAIN-SUFFIX,cursor-cdn.com
+# DOMAIN-SUFFIX,cursorapi.com
+# DOMAIN-SUFFIX,cursorvm.com
