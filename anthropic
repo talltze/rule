@@ -1,0 +1,29 @@
+# ==========================================
+# Anthropic / Claude 分流规则（Loon .list 格式）
+# 建议绑定策略：固定单一纯净节点（美 / 日 / 英，严禁选香港，切勿用自动测速切换）
+# ==========================================
+
+# --- 1. 核心业务、API、文档与短链 ---
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,clau.de
+
+# --- 2. Artifacts 预览、用户文件与 MCP 生态 ---
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,claudemcpclient.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN-SUFFIX,claudepages.dev
+DOMAIN-SUFFIX,claudestudio.com
+
+# --- 3. 专属 CDN、静态资源与认证 ---
+DOMAIN,anthropic.com.cdn.cloudflare.net
+DOMAIN,servd-anthropic-website.b-cdn.net
+DOMAIN,anthropic.auth0.com
+DOMAIN,anthropic-com.ghost.io
+DOMAIN,cdn.usefathom.com
+
+# --- 4. Cloudflare Turnstile 人机校验（按需保留）---
+# 若网页/App 反复弹出人机验证，保持启用；
+# 若与你其他走非美区节点的 Cloudflare 网站冲突，可注释掉此行
+DOMAIN,challenges.cloudflare.com
