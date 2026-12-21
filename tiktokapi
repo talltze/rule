@@ -1,0 +1,38 @@
+# NAME: TikTokAPI
+# DESCRIPTION: TikTok 核心业务、登录鉴权、互动、上传与字节海外风控 SDK（完全替代 blackmatrix7/TikTok.list）
+# UPDATED: 2026-12
+# NOTE: 必须排在 tiktokcdn 规则下方；请绑定同地区 4X 家宽节点
+
+# === 1. TikTok 主站与分区核心 API（含 USDS 美区与 EU 欧区）===
+DOMAIN-SUFFIX,tiktok.com
+DOMAIN-SUFFIX,tiktokv.com
+DOMAIN-SUFFIX,tiktokv.us
+DOMAIN-SUFFIX,tiktokv.eu
+DOMAIN-SUFFIX,tiktokw.us
+DOMAIN-SUFFIX,tiktokw.eu
+DOMAIN-SUFFIX,tik-tokapi.com
+DOMAIN-SUFFIX,tiktokapis.com
+DOMAIN-SUFFIX,tiktokd.org
+DOMAIN-SUFFIX,tiktokd.net
+DOMAIN-SUFFIX,tiktokglobalshop.com
+DOMAIN-SUFFIX,tiktokglobalshopv.com
+
+# === 2. 字节海外风控、设备指纹、日志上报与配置下发 ===
+DOMAIN-SUFFIX,byteoversea.com
+DOMAIN-SUFFIX,byteoversea.net
+DOMAIN-SUFFIX,byteintl.com
+DOMAIN-SUFFIX,byteintlapi.com
+DOMAIN-SUFFIX,bytegecko-i18n.com
+DOMAIN-SUFFIX,bytedapm.com
+DOMAIN-SUFFIX,byteglb.com
+DOMAIN-SUFFIX,isnssdk.com
+DOMAIN-SUFFIX,sgsnssdk.com
+DOMAIN-SUFFIX,sgpstatp.com
+
+# === 3. 历史兼容域名 ===
+DOMAIN-SUFFIX,musical.ly
+
+# === 4. 兜底关键字（放最末尾，承接未来新增的 TikTok 接口子域）===
+# 因上方的 tiktokcdn 已优先截走所有媒体 CDN，此处不会误吸视频大流量
+DOMAIN-KEYWORD,tiktok
+DOMAIN-KEYWORD,musical.ly
