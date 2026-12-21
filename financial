@@ -1,29 +1,39 @@
 # NAME: Financial
+# DESCRIPTION: HSBC HK / CNCBI / ZA Bank / Wise
 # UPDATED: 2026-12
 
-# === HSBC HK  ===
+# === HSBC HK (含 PayMe 与在线客服) ===
 DOMAIN-SUFFIX,hsbc.com.hk
 DOMAIN-SUFFIX,hsbc.hk
 DOMAIN-SUFFIX,hsbc
 DOMAIN-SUFFIX,hsbc.com
 DOMAIN-SUFFIX,hsbc.net
+DOMAIN-SUFFIX,hsbcnet.com
+DOMAIN-SUFFIX,vv1865.com
 DOMAIN-SUFFIX,hsbc.edge.sdk.awswaf.com
 DOMAIN-SUFFIX,c-hsbc.lytics.io
-# 如 App 内「线上对话」客服打不开，取消下面两行注释（第三方客服 SDK）
+# 第三方在线客服 SDK（如不需要或担心影响其他海外网站客服，可注释掉以下两行）
 DOMAIN-SUFFIX,liveperson.net
 DOMAIN-SUFFIX,lpsnmedia.net
 
-# === CNCBI  ===
+# === CNCBI (中信银行国际 / inMotion) ===
 DOMAIN-SUFFIX,cncbinternational.com
+DOMAIN-SUFFIX,cncbinternational.com.hk
 DOMAIN-SUFFIX,citicbank.com.hk
+DOMAIN-SUFFIX,cncbi.com.hk
 
-# === ZA Bank  ===
+# === ZA Bank (众安银行 / ZA Insure / ZA Invest) ===
 DOMAIN-SUFFIX,za.group
 DOMAIN-SUFFIX,zainvest.group
 DOMAIN-SUFFIX,zajourney.com
 DOMAIN-SUFFIX,zaticdn.com
 DOMAIN-SUFFIX,zabank.com
+DOMAIN-SUFFIX,zabank.com.hk
+DOMAIN-SUFFIX,zatech.com
 
-# === Wise ===
+# === Wise (原 TransferWise) ===
 DOMAIN-SUFFIX,wise.com
 DOMAIN-SUFFIX,transferwise.com
+DOMAIN-SUFFIX,wise-assets.com
+DOMAIN-SUFFIX,wise.tech
+DOMAIN-SUFFIX,transferwise.tech
