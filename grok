@@ -19,7 +19,7 @@ DOMAIN,grok.x.com
 
 # --- 5. Cloudflare Turnstile 人机验证（按需保留）---
 # 如果你的 OpenAI 或 Claude 规则里已经写了这一条，建议只保留在一个策略组中，避免冲突
-DOMAIN,challenges.cloudflare.com
+# DOMAIN,challenges.cloudflare.com
 
 # --- 6. Grok Build (原 Cursor) 联动域名（可选，不用可保持注释）---
 # DOMAIN-SUFFIX,cursor.sh
