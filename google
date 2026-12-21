@@ -1,0 +1,70 @@
+# NAME: Google
+# DESCRIPTION: Google 搜索、Gmail、Drive、Maps、Play、Android、Chrome 与开发生态（须排在 Gemini / YouTube 下方）
+# UPDATED: 2026-12
+
+# === 1. Google 核心主域与常用地区后缀 ===
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,google.com.hk
+DOMAIN-SUFFIX,google.com.tw
+DOMAIN-SUFFIX,google.co.jp
+DOMAIN-SUFFIX,google.co.uk
+DOMAIN-SUFFIX,google.com.sg
+DOMAIN-SUFFIX,google.com.au
+DOMAIN-SUFFIX,google.ca
+DOMAIN-SUFFIX,google.de
+DOMAIN-SUFFIX,google.fr
+DOMAIN-SUFFIX,google.co.kr
+DOMAIN-SUFFIX,google.cn
+DOMAIN-SUFFIX,g.co
+DOMAIN-SUFFIX,goo.gl
+DOMAIN-SUFFIX,goog
+DOMAIN-SUFFIX,google
+
+# === 2. 核心接口、静态资源与内容分发 ===
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,googleapis.cn
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,gstatic.cn
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,gvt0.com
+DOMAIN-SUFFIX,gvt1.com
+DOMAIN-SUFFIX,gvt2.com
+DOMAIN-SUFFIX,gvt3.com
+DOMAIN-SUFFIX,1e100.net
+DOMAIN-SUFFIX,xn--ngstr-lra8j.com
+DOMAIN-SUFFIX,googlezip.net
+DOMAIN-SUFFIX,recaptcha.net
+DOMAIN-SUFFIX,pki.goog
+
+# === 3. Gmail、Android、Chrome 与 Play ===
+DOMAIN-SUFFIX,gmail.com
+DOMAIN-SUFFIX,googlemail.com
+DOMAIN-SUFFIX,android.com
+DOMAIN-SUFFIX,chrome.com
+DOMAIN-SUFFIX,chromium.org
+DOMAIN-SUFFIX,chromecast.com
+DOMAIN-SUFFIX,googleplay.com
+
+# === 4. Google 开发者、云服务与周边生态 ===
+DOMAIN-SUFFIX,google.dev
+DOMAIN-SUFFIX,google.org
+DOMAIN-SUFFIX,google.net
+DOMAIN-SUFFIX,google.io
+DOMAIN-SUFFIX,googleblog.com
+DOMAIN-SUFFIX,googlesource.com
+DOMAIN-SUFFIX,googledomains.com
+DOMAIN-SUFFIX,withgoogle.com
+DOMAIN-SUFFIX,appspot.com
+DOMAIN-SUFFIX,firebaseio.com
+DOMAIN-SUFFIX,firebaseapp.com
+DOMAIN-SUFFIX,web.app
+DOMAIN-SUFFIX,gcr.io
+DOMAIN-SUFFIX,go.dev
+DOMAIN-SUFFIX,golang.org
+DOMAIN-SUFFIX,tensorflow.org
+DOMAIN-SUFFIX,kaggle.com
+DOMAIN-SUFFIX,abc.xyz
+DOMAIN-SUFFIX,blogger.com
+DOMAIN-SUFFIX,blogspot.com
+DOMAIN-SUFFIX,waze.com
+DOMAIN-SUFFIX,waymo.com
