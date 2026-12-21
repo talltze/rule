@@ -1,0 +1,33 @@
+# NAME: TikTokCDN
+# DESCRIPTION: TikTok 视频流、封面图、特效资源与直播拉流 CDN（仅剥离大流量媒体）
+# UPDATED: 2026-12
+# NOTE: 必须紧贴在 tiktokapi 规则正上方；所选普通节点须与 TikTok API 处于同一国家/地区
+
+# === 短视频流、封面图与音频核心 CDN ===
+DOMAIN-SUFFIX,tiktokcdn.com
+DOMAIN-SUFFIX,tiktokcdn-us.com
+DOMAIN-SUFFIX,tiktokcdn-eu.com
+DOMAIN-SUFFIX,tiktokcdn-eu.net
+DOMAIN-SUFFIX,tiktokcdn-in.com
+DOMAIN-SUFFIX,tiktokrow-cdn.com
+DOMAIN-SUFFIX,tik-tokcdn.com
+DOMAIN-KEYWORD,-tiktokcdn-com
+
+# === 直播视频拉流 CDN ===
+DOMAIN-SUFFIX,ttlivecdn.com
+DOMAIN-SUFFIX,tiktokcdn-liveplay.myqcloud.com
+
+# === 静态图片、头像、贴纸、特效与前端资源 ===
+DOMAIN-SUFFIX,ibyteimg.com
+DOMAIN-SUFFIX,ibytedtos.com
+DOMAIN-SUFFIX,muscdn.com
+DOMAIN-SUFFIX,ttwstatic.com
+DOMAIN-SUFFIX,byteeffecttos-g.com
+DOMAIN-SUFFIX,bytefcdn-oversea.com
+DOMAIN-SUFFIX,bytefcdn-ttpeu.com
+DOMAIN-SUFFIX,byteintlstatic.com
+
+# === 网页端视频流（精确匹配，不放行 tiktok.com 主域）===
+DOMAIN,v16-webapp.tiktok.com
+DOMAIN,v16-webapp-prime.tiktok.com
+DOMAIN,v19-webapp-prime.tiktok.com
