@@ -1,0 +1,8 @@
+# NAME: YouTubeMusic
+# DESCRIPTION: YouTube Music 网页与 iOS 客户端（须排在 YouTube 规则上方）
+# UPDATED: 2026-12
+
+DOMAIN,music.youtube.com
+USER-AGENT,com.google.ios.youtubemusic*
+USER-AGENT,YouTubeMusic*
+USER-AGENT,*YouTubeMusic*
