@@ -1,0 +1,32 @@
+# NAME: GitHub
+# DESCRIPTION: GitHub 主站、Raw/Release 下载、Pages、GHCR 与 Copilot
+# UPDATED: 2026-12
+
+# === 核心主站、资源与生态 ===
+DOMAIN-SUFFIX,github.com
+DOMAIN-SUFFIX,githubusercontent.com
+DOMAIN-SUFFIX,githubassets.com
+DOMAIN-SUFFIX,github.io
+DOMAIN-SUFFIX,github.dev
+DOMAIN-SUFFIX,github.blog
+DOMAIN-SUFFIX,github.community
+DOMAIN-SUFFIX,github.net
+DOMAIN-SUFFIX,githubapp.com
+DOMAIN-SUFFIX,githubstatus.com
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,githubnext.com
+DOMAIN-SUFFIX,githubpreview.dev
+DOMAIN-SUFFIX,ghcr.io
+DOMAIN-SUFFIX,git.io
+DOMAIN-SUFFIX,dependabot.com
+DOMAIN-SUFFIX,myoctocat.com
+DOMAIN-SUFFIX,thegithubshop.com
+DOMAIN-SUFFIX,rawgit.com
+DOMAIN-SUFFIX,rawgithub.com
+
+# === S3 发布包与用户附件托管 ===
+DOMAIN,github-cloud.s3.amazonaws.com
+DOMAIN,github-com.s3.amazonaws.com
+DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
+DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
+DOMAIN,github-production-repository-file-5c1aeb.s3.amazonaws.com
