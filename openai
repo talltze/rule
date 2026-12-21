@@ -42,4 +42,4 @@ DOMAIN-SUFFIX,identrust.com
 # --- 6. Cloudflare Turnstile 验证（按需保留）---
 # 若 ChatGPT 网页/登录反复弹验证码转圈，保持启用；
 # 若其他走非美区节点的网站因此出现验证异常，可注释掉此行
-DOMAIN,challenges.cloudflare.com
+# DOMAIN,challenges.cloudflare.com
