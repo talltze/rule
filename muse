@@ -1,0 +1,30 @@
+# ==========================================
+# Meta Muse AI 分流规则
+# ==========================================
+
+# --- 1. Muse 核心与客户端域名 ---
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,museai.com
+DOMAIN-SUFFIX,ecto1.ai
+
+# --- 2. Meta AI 边缘 API 与云端虚拟机 (CVM) ---
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaivm.com
+
+# --- 3. Meta 精确登录与 Graph 接口（不接管整个 meta.com）---
+DOMAIN,auth.meta.com
+DOMAIN,meta.graph.meta.com
+
+# --- 4. Meta OHTTP 隐私配置与中继 (Fastly) ---
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+
+# --- 5. Facebook 登录授权与基础设施 ---
+# 如不想让 Facebook App/网页一起走美区，可只保留下面前 2 行精确域名，注释掉后 5 行
+DOMAIN,connect.facebook.net
+DOMAIN,ep7.facebook.com
+# DOMAIN-SUFFIX,facebook.com
+# DOMAIN-SUFFIX,fb.com
+# DOMAIN-SUFFIX,fbcdn.net
+# DOMAIN-SUFFIX,fbsbx.com
+# DOMAIN-SUFFIX,fbpigeon.com
