@@ -1,0 +1,53 @@
+# NAME: Meta
+# DESCRIPTION: Facebook / Messenger / Instagram / Threads / WhatsApp / Oculus (与 Meta Muse 隔离)
+# UPDATED: 2026-12
+# NOTE: 务必排在 Muse 规则下方，本列表刻意不包含 muse.ai / meta.ai / metaaivm.com / OHTTP 等 AI 域名
+
+# === Facebook & Messenger ===
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,facebook.net
+DOMAIN-SUFFIX,fb.com
+DOMAIN-SUFFIX,fb.me
+DOMAIN-SUFFIX,fb.gg
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,fbpigeon.com
+DOMAIN-SUFFIX,fbaddins.com
+DOMAIN-SUFFIX,fbworkmail.com
+DOMAIN-SUFFIX,facebookmail.com
+DOMAIN-SUFFIX,messenger.com
+DOMAIN-SUFFIX,m.me
+DOMAIN-SUFFIX,accountkit.com
+DOMAIN-SUFFIX,thefacebook.com
+
+# === Instagram ===
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,ig.me
+DOMAIN-SUFFIX,instagr.am
+DOMAIN-SUFFIX,igcdn.com
+DOMAIN-SUFFIX,igsonar.com
+
+# === Threads（同时覆盖现行主域与旧跳转域）===
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,threads.net
+
+# === WhatsApp ===
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,whatsapp.net
+DOMAIN-SUFFIX,wa.me
+DOMAIN-SUFFIX,whatsapp.biz
+DOMAIN-SUFFIX,whatsapp.org
+DOMAIN-SUFFIX,whatsappbrand.com
+
+# === Meta 官网、账户中心与 Quest / Oculus ===
+# 因为 Muse 排在上方，auth.meta.com 与 meta.graph.meta.com 会先命中 Muse，不会冲突
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,oculus.com
+DOMAIN-SUFFIX,oculuscdn.com
+DOMAIN-SUFFIX,oculusvr.com
+DOMAIN-SUFFIX,workplace.com
+
+# === Meta 官方 ASN 直连 IP 兜底（可选，默认注释以防误吸 Muse 的纯 IP 连接）===
+# 你的配置已自带 GeoLite2-ASN.mmdb；仅在 WhatsApp 语音/消息出现直连 IP 抽风时取消注释
+# IP-ASN,32934,no-resolve
