@@ -1,0 +1,84 @@
+# ==========================================
+# Cloudflare 分流规则（Loon .list 格式）
+# 建议绑定策略：低延迟海外纯净节点（或按需设为 DIRECT）
+# 注意：务必排在 OpenAI / Claude / Grok 等 AI 规则之后！
+# ==========================================
+
+# --- 1. 核心官网、控制台、API 与附属域 ---
+DOMAIN-SUFFIX,cloudflare.com
+DOMAIN-SUFFIX,cloudflare.net
+DOMAIN-SUFFIX,cloudflare.dev
+DOMAIN-SUFFIX,cloudflarestatus.com
+DOMAIN-SUFFIX,cloudflare.tv
+DOMAIN-SUFFIX,cloudflareinsights.com
+DOMAIN-SUFFIX,cloudflareapps.com
+DOMAIN-SUFFIX,cloudflarebolt.com
+DOMAIN-SUFFIX,cloudflareok.com
+DOMAIN-SUFFIX,cloudflarepreview.com
+DOMAIN-SUFFIX,cloudflareprod.com
+DOMAIN-SUFFIX,cloudflaressl.com
+DOMAIN-SUFFIX,cloudflarestaging.com
+DOMAIN-SUFFIX,cloudflaretest.com
+DOMAIN-SUFFIX,pacloudflare.com
+
+# --- 2. 开发者平台 (Workers / Pages / R2 / Stream / Images) ---
+DOMAIN-SUFFIX,workers.dev
+DOMAIN-SUFFIX,pages.dev
+DOMAIN-SUFFIX,r2.dev
+DOMAIN-SUFFIX,cloudflarestorage.com
+DOMAIN-SUFFIX,cloudflarestoragegw.com
+DOMAIN-SUFFIX,cloudflarestream.com
+DOMAIN-SUFFIX,videodelivery.net
+DOMAIN-SUFFIX,imagedelivery.net
+
+# --- 3. Zero Trust、Tunnel 穿透与 IPFS 网关 ---
+DOMAIN-SUFFIX,cloudflareaccess.com
+DOMAIN-SUFFIX,argotunnel.com
+DOMAIN-SUFFIX,trycloudflare.com
+DOMAIN-SUFFIX,cloudflare-ipfs.com
+DOMAIN-SUFFIX,cf-ipfs.com
+
+# --- 4. WARP、1.1.1.1 DNS 与解析服务 ---
+DOMAIN-SUFFIX,cloudflareclient.com
+DOMAIN-SUFFIX,cloudflarewarp.com
+DOMAIN-SUFFIX,warp.plus
+DOMAIN-SUFFIX,cloudflare-dns.com
+DOMAIN-SUFFIX,cloudflareresolve.com
+DOMAIN-SUFFIX,cloudflare-quic.com
+DOMAIN-SUFFIX,one.one.one
+DOMAIN-SUFFIX,every1dns.net
+DOMAIN-SUFFIX,cf-ns.com
+DOMAIN-SUFFIX,cf-ns.net
+DOMAIN-SUFFIX,cf-ns.site
+DOMAIN-SUFFIX,cf-ns.tech
+
+# --- 5. Cloudflare 中国区合作域名（按需取消注释，默认不强行拉去代理）---
+# DOMAIN-SUFFIX,cloudflare-cn.com
+# DOMAIN-SUFFIX,cloudflarecn.net
+# DOMAIN-SUFFIX,cloudflareinsights-cn.com
+
+# --- 6. Cloudflare 官方 IPv4 / IPv6 段 (共 15 + 7 段) ---
+# 默认带 no-resolve：仅匹配直连 IP 流量，不额外触发 DNS 解析；
+# 若想顺带接管“所有套了 Cloudflare CDN 的第三方域名”，可将 no-resolve 删除（务必确保 AI 规则在本规则上方）
+IP-CIDR,103.21.244.0/22,no-resolve
+IP-CIDR,103.22.200.0/22,no-resolve
+IP-CIDR,103.31.4.0/22,no-resolve
+IP-CIDR,104.16.0.0/13,no-resolve
+IP-CIDR,104.24.0.0/14,no-resolve
+IP-CIDR,108.162.192.0/18,no-resolve
+IP-CIDR,131.0.72.0/22,no-resolve
+IP-CIDR,141.101.64.0/18,no-resolve
+IP-CIDR,162.158.0.0/15,no-resolve
+IP-CIDR,172.64.0.0/13,no-resolve
+IP-CIDR,173.245.48.0/20,no-resolve
+IP-CIDR,188.114.96.0/20,no-resolve
+IP-CIDR,190.93.240.0/20,no-resolve
+IP-CIDR,197.234.240.0/22,no-resolve
+IP-CIDR,198.41.128.0/17,no-resolve
+IP-CIDR6,2400:cb00::/32,no-resolve
+IP-CIDR6,2405:8100::/32,no-resolve
+IP-CIDR6,2405:b500::/32,no-resolve
+IP-CIDR6,2606:4700::/32,no-resolve
+IP-CIDR6,2803:f800::/32,no-resolve
+IP-CIDR6,2a06:98c0::/29,no-resolve
+IP-CIDR6,2c0f:f248::/32,no-resolve
