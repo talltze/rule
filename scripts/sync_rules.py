@@ -5,8 +5,8 @@ Incremental, non-destructive upstream rule sync for talltze/rules.
 Design goals:
 - Never overwrite or delete existing hand-written rules or Chinese section comments.
 - Respect rules explicitly commented out by the user (e.g. `# DOMAIN,challenges.cloudflare.com`).
-- Skip upstream domains already covered by an existing DOMAIN-SUFFIX or DOMAIN-KEYWORD.
-- Respect cross-file `dedupe_against` lists (e.g. `google` won't pull `gemini` / `youtube` rules).
+- Skip upstream domains already covered by an existing DOMAIN / DOMAIN-SUFFIX / DOMAIN-KEYWORD.
+- Respect global and per-file `exclude` lists as well as cross-file `dedupe_against` lists.
 - Append genuinely new rules under `# === Upstream Sync (自动同步新增) ===`.
 """
 
@@ -23,7 +23,8 @@ import urllib.request
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CONFIG_PATH = pathlib.Path(__file__).resolve().parent / "sync_config.json"
 SYNC_HEADER = "# === Upstream Sync (自动同步新增) ==="
-UPDATED_RE = re.compile(r"^(#\s*UPDATED:\s*)\d{4}-\d{2}(?:-\d{2})?\s*$", re.MULTILINE)
+UPDATED_RE = re.compile(r"^(#\s*UPDATED:\s*)\d{4}-\d{2}(?:-\d{2})?[ \t]*$", re.MULTILINE)
+PARSE_TYPES = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "IP-CIDR", "IP-CIDR6", "IP-ASN", "USER-AGENT"}
 
 
 def normalize_rule(line: str, allowed_types: set[str]) -> tuple[str, str, str] | None:
@@ -44,16 +45,16 @@ def normalize_rule(line: str, allowed_types: set[str]) -> tuple[str, str, str] |
         val = val.lower().rstrip(".")
         canonical = f"{rtype},{val}"
     elif rtype in {"IP-CIDR", "IP-CIDR6", "IP-ASN"}:
-        extra = [p for p in parts[2:] if p.lower() == "no-resolve"]
-        canonical = f"{rtype},{val},no-resolve" if extra or rtype in {"IP-CIDR", "IP-CIDR6", "IP-ASN"} else f"{rtype},{val}"
+        canonical = f"{rtype},{val},no-resolve"
     else:
         canonical = f"{rtype},{val}"
     return rtype, val, canonical
 
 
-def extract_rules_from_text(text: str, allowed_types: set[str]) -> tuple[set[str], set[str], set[str], set[str]]:
-    """Return (exact_canonical, suffixes, keywords, commented_out_canonical)."""
+def extract_rules_from_text(text: str) -> tuple[set[str], set[str], set[str], set[str], set[str]]:
+    """Return (exact_canonical, exact_domains, suffixes, keywords, commented_out_canonical)."""
     exact: set[str] = set()
+    exact_domains: set[str] = set()
     suffixes: set[str] = set()
     keywords: set[str] = set()
     commented: set[str] = set()
@@ -62,28 +63,39 @@ def extract_rules_from_text(text: str, allowed_types: set[str]) -> tuple[set[str
         stripped = line.strip()
         if stripped.startswith("#"):
             uncommented = stripped.lstrip("#").strip()
-            parsed = normalize_rule(uncommented, allowed_types)
+            parsed = normalize_rule(uncommented, PARSE_TYPES)
             if parsed:
                 commented.add(parsed[2])
             continue
-        parsed = normalize_rule(stripped, allowed_types)
+        parsed = normalize_rule(stripped, PARSE_TYPES)
         if not parsed:
             continue
         rtype, val, canonical = parsed
         exact.add(canonical)
-        if rtype == "DOMAIN-SUFFIX":
+        if rtype == "DOMAIN":
+            exact_domains.add(val)
+        elif rtype == "DOMAIN-SUFFIX":
             suffixes.add(val)
         elif rtype == "DOMAIN-KEYWORD":
             keywords.add(val)
 
-    return exact, suffixes, keywords, commented
+    return exact, exact_domains, suffixes, keywords, commented
 
 
-def is_covered(rtype: str, val: str, canonical: str, exact: set[str], suffixes: set[str], keywords: set[str]) -> bool:
+def is_covered(
+    rtype: str,
+    val: str,
+    canonical: str,
+    exact: set[str],
+    exact_domains: set[str],
+    suffixes: set[str],
+    keywords: set[str],
+) -> bool:
     if canonical in exact:
         return True
     if rtype in {"DOMAIN", "DOMAIN-SUFFIX"}:
-        if val in suffixes:
+        # Don't duplicate an existing exact DOMAIN with DOMAIN-SUFFIX of the exact same host
+        if val in exact_domains or val in suffixes:
             return True
         labels = val.split(".")
         for i in range(1, len(labels)):
@@ -108,11 +120,11 @@ def main() -> int:
     global_exclude = set(cfg.get("global_exclude", []))
     rules_cfg = cfg["rules"]
 
-    # Pre-load all existing local rule files for cross-file deduplication
-    file_cache: dict[str, tuple[set[str], set[str], set[str], set[str]]] = {}
+    # Pre-load all existing local rule files (including existing DOMAIN-KEYWORDs) for coverage
+    file_cache: dict[str, tuple[set[str], set[str], set[str], set[str], set[str]]] = {}
     for p in ROOT.iterdir():
         if p.is_file() and not p.name.startswith("."):
-            file_cache[p.name] = extract_rules_from_text(p.read_text(encoding="utf-8"), allowed_types)
+            file_cache[p.name] = extract_rules_from_text(p.read_text(encoding="utf-8"))
 
     today_ym = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m")
     summary_lines: list[str] = []
@@ -125,17 +137,19 @@ def main() -> int:
             continue
 
         content = target.read_text(encoding="utf-8")
-        exact, suffixes, keywords, commented = file_cache[filename]
+        exact, exact_domains, suffixes, keywords, commented = file_cache[filename]
         exclude_types = set(spec.get("exclude_types", []))
+        per_file_exclude = set(spec.get("exclude", []))
 
-        # Combine coverage from self + dedupe_against files
-        cov_exact = set(exact) | commented | global_exclude
+        cov_exact = set(exact) | commented | global_exclude | per_file_exclude
+        cov_domains = set(exact_domains)
         cov_suffixes = set(suffixes)
         cov_keywords = set(keywords)
         for other in spec.get("dedupe_against", []):
             if other in file_cache:
-                o_exact, o_suffixes, o_keywords, _ = file_cache[other]
+                o_exact, o_domains, o_suffixes, o_keywords, _ = file_cache[other]
                 cov_exact |= o_exact
+                cov_domains |= o_domains
                 cov_suffixes |= o_suffixes
                 cov_keywords |= o_keywords
 
@@ -156,7 +170,7 @@ def main() -> int:
                 rtype, val, canonical = parsed
                 if rtype in exclude_types or canonical in seen_candidates:
                     continue
-                if is_covered(rtype, val, canonical, cov_exact, cov_suffixes, cov_keywords):
+                if is_covered(rtype, val, canonical, cov_exact, cov_domains, cov_suffixes, cov_keywords):
                     continue
                 seen_candidates.add(canonical)
                 candidates.append((rtype, val, canonical))
@@ -165,7 +179,7 @@ def main() -> int:
         new_suffixes = {val for rtype, val, _ in candidates if rtype == "DOMAIN-SUFFIX"}
         final_new: list[str] = []
         for rtype, val, canonical in candidates:
-            if rtype == "DOMAIN" and is_covered(rtype, val, canonical, set(), new_suffixes, set()):
+            if rtype == "DOMAIN" and is_covered(rtype, val, canonical, set(), set(), new_suffixes, set()):
                 continue
             final_new.append(canonical)
 
