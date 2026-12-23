@@ -76,4 +76,4 @@ DOMAIN-SUFFIX,colab.googleusercontent.com
 DOMAIN,developerprofiles-pa.googleapis.com
 
 # === Google Cloud Vertex AI（按需取消注释）===
-# DOMAIN-SUFFIX,aiplatform.googleapis.com
+DOMAIN-SUFFIX,aiplatform.googleapis.com
