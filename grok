@@ -13,6 +13,7 @@ DOMAIN-SUFFIX,spacexsi.com
 # --- 3. 用户生成内容托管与共享账号生态 ---
 DOMAIN-SUFFIX,grokusercontent.com
 DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,grokbot.com
 
 # --- 4. X 网页端内置 Grok 精确入口（不粗暴接管整个 x.com）---
 DOMAIN,grok.x.com

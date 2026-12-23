@@ -28,3 +28,5 @@ DOMAIN,cdn-ali.content.steamchina.com
 DOMAIN,test.steampowered.com
 DOMAIN,steambroadcast.akamaized.net
 DOMAIN,steamcdn-a.akamaihd.net
+DOMAIN,steampipe.steamcontent.tnkjmec.com
+DOMAIN-SUFFIX,cm.steampowered.com

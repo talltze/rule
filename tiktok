@@ -51,3 +51,4 @@ DOMAIN-SUFFIX,musical.ly
 # === 兜底关键字 ===
 DOMAIN-KEYWORD,tiktok
 DOMAIN-KEYWORD,musical.ly
+USER-AGENT,TikTok*

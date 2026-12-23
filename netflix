@@ -38,3 +38,6 @@ DOMAIN-KEYWORD,apiproxy-device-prod-nlb-
 IP-ASN,2906,no-resolve
 IP-ASN,40027,no-resolve
 IP-ASN,55095,no-resolve
+
+# === 客户端标识 ===
+USER-AGENT,Argo*
