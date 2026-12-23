@@ -1,0 +1,68 @@
+name: Weekly Upstream Rules Sync
+
+on:
+  schedule:
+    # 每周一 12:00 (UTC+8) 自动运行
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run incremental rule sync
+        run: python3 scripts/sync_rules.py
+
+      - name: Check for rule changes
+        id: diff
+        run: |
+          if git diff --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Create or update Pull Request
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          BRANCH="chore/upstream-sync"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git checkout -B "$BRANCH"
+          git add -A
+          git reset -- scripts/.last_sync_summary.md 2>/dev/null || true
+          git commit -m "chore(rules): weekly upstream sync ($(date -u +%Y-%m-%d))"
+          git push --force-with-lease origin "$BRANCH"
+
+          BODY_FILE="scripts/.last_sync_summary.md"
+          if [ ! -f "$BODY_FILE" ]; then
+            echo "Weekly upstream rules sync." > "$BODY_FILE"
+          fi
+
+          EXISTING_PR=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
+          if [ -n "$EXISTING_PR" ]; then
+            gh pr edit "$EXISTING_PR" --body-file "$BODY_FILE"
+          else
+            gh pr create \
+              --base main \
+              --head "$BRANCH" \
+              --title "chore(rules): weekly upstream sync" \
+              --body-file "$BODY_FILE"
+          fi
