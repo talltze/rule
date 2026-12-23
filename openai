@@ -11,6 +11,7 @@ DOMAIN-SUFFIX,ai.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 
 # --- 2. 静态资源、用户文件与灰度开关 ---

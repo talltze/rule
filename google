@@ -19,6 +19,7 @@ DOMAIN-SUFFIX,g.co
 DOMAIN-SUFFIX,goo.gl
 DOMAIN-SUFFIX,goog
 DOMAIN-SUFFIX,google
+DOMAIN-SUFFIX,gle
 
 # === 2. 核心接口、静态资源与内容分发 ===
 DOMAIN-SUFFIX,googleapis.com
@@ -59,6 +60,7 @@ DOMAIN-SUFFIX,firebaseio.com
 DOMAIN-SUFFIX,firebaseapp.com
 DOMAIN-SUFFIX,web.app
 DOMAIN-SUFFIX,gcr.io
+DOMAIN-SUFFIX,pkg.dev
 DOMAIN-SUFFIX,go.dev
 DOMAIN-SUFFIX,golang.org
 DOMAIN-SUFFIX,tensorflow.org
