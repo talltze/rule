@@ -46,6 +46,7 @@ DOMAIN-SUFFIX,cloudflare-dns.com
 DOMAIN-SUFFIX,cloudflareresolve.com
 DOMAIN-SUFFIX,cloudflare-quic.com
 DOMAIN-SUFFIX,one.one.one
+DOMAIN-SUFFIX,one.one.one.one
 DOMAIN-SUFFIX,every1dns.net
 DOMAIN-SUFFIX,cf-ns.com
 DOMAIN-SUFFIX,cf-ns.net

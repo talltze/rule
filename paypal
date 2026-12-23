@@ -51,4 +51,4 @@ DOMAIN-KEYWORD,paypal
 
 # === 6. 3D Secure 银行卡验证框架（可选，默认注释以免误影响其他代理站结账）===
 # 如在 PayPal 绑卡或支付时 3DS 短信验证弹窗一直白屏，再取消此行注释
-# DOMAIN-SUFFIX,
+# DOMAIN-SUFFIX,cardinalcommerce.com

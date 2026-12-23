@@ -3,6 +3,7 @@
 # UPDATED: 2026-12
 
 DOMAIN-SUFFIX,youtube.com
+DOMAIN-SUFFIX,youtube
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,ytimg.com
@@ -19,6 +20,5 @@ DOMAIN-SUFFIX,withyoutube.com
 DOMAIN,youtubei.googleapis.com
 DOMAIN,youtube-ui.l.google.com
 DOMAIN,wide-youtube.l.google.com
-DOMAIN,yt3.ggpht.com
 USER-AGENT,com.google.ios.youtube*
 USER-AGENT,YouTube*
