@@ -37,6 +37,7 @@ DOMAIN-SUFFIX,finder.video.qq.com
 DOMAIN-SUFFIX,wxsnsdy.tc.qq.com
 DOMAIN-SUFFIX,wxsnsdythumb.tc.qq.com
 DOMAIN-SUFFIX,vweixinf.tc.qq.com
+USER-AGENT,MicroMessenger*
 
 # === 可选：企业微信（不用可保持注释）===
 # DOMAIN-SUFFIX,wework.qq.com
