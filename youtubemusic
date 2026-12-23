@@ -6,3 +6,6 @@ DOMAIN,music.youtube.com
 USER-AGENT,com.google.ios.youtubemusic*
 USER-AGENT,YouTubeMusic*
 USER-AGENT,*YouTubeMusic*
+
+# === Upstream Sync (自动同步新增) ===
+USER-AGENT,*com.google.ios.youtubemusic*

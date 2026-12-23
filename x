@@ -24,3 +24,9 @@ DOMAIN-SUFFIX,twitteroauth.com
 DOMAIN-SUFFIX,twitterstat.us
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN,twitter.map.fastly.net
+
+# === Upstream Sync (自动同步新增) ===
+DOMAIN-SUFFIX,twimg.co
+DOMAIN-SUFFIX,twimg.org
+DOMAIN-SUFFIX,twtrdns.net
+DOMAIN-SUFFIX,twvid.com

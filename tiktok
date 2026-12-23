@@ -51,3 +51,12 @@ DOMAIN-SUFFIX,musical.ly
 # === 兜底关键字 ===
 DOMAIN-KEYWORD,tiktok
 DOMAIN-KEYWORD,musical.ly
+
+# === Upstream Sync (自动同步新增) ===
+DOMAIN,lf16-pkgcdn.pitaya-clientai.com
+DOMAIN-SUFFIX,capcut.com
+DOMAIN-SUFFIX,capcutapi.com
+DOMAIN-SUFFIX,capcutapi.us
+DOMAIN-SUFFIX,capcutstatic.com
+DOMAIN-SUFFIX,ttwebview.com
+USER-AGENT,TikTok*

@@ -44,3 +44,10 @@ DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
 DOMAIN,f3b7q2p3.ssl.hwcdn.net
 DOMAIN,steamcloudsweden.blob.core.windows.net
 DOMAIN,steamugcquincy.blob.core.windows.net
+
+# === Upstream Sync (自动同步新增) ===
+DOMAIN-SUFFIX,fanatical.com
+DOMAIN-SUFFIX,humblebundle.com
+DOMAIN-SUFFIX,steamstat.us
+DOMAIN-SUFFIX,steamunlocked.net
+DOMAIN-SUFFIX,valve.net

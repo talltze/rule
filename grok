@@ -26,3 +26,6 @@ DOMAIN,grok.x.com
 # DOMAIN-SUFFIX,cursor-cdn.com
 # DOMAIN-SUFFIX,cursorapi.com
 # DOMAIN-SUFFIX,cursorvm.com
+
+# === Upstream Sync (自动同步新增) ===
+DOMAIN-SUFFIX,grokbot.com

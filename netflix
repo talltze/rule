@@ -38,3 +38,10 @@ DOMAIN-KEYWORD,apiproxy-device-prod-nlb-
 IP-ASN,2906,no-resolve
 IP-ASN,40027,no-resolve
 IP-ASN,55095,no-resolve
+
+# === Upstream Sync (自动同步新增) ===
+DOMAIN,e13252.dscg.akamaiedge.net
+DOMAIN,h-netflix.online-metrix.net
+DOMAIN-SUFFIX,flxvpn.net
+DOMAIN-SUFFIX,nflxsearch.net
+USER-AGENT,Argo*

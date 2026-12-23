@@ -28,3 +28,8 @@ DOMAIN,cdn-ali.content.steamchina.com
 DOMAIN,test.steampowered.com
 DOMAIN,steambroadcast.akamaized.net
 DOMAIN,steamcdn-a.akamaihd.net
+
+# === Upstream Sync (自动同步新增) ===
+DOMAIN,steampipe.steamcontent.tnkjmec.com
+DOMAIN-SUFFIX,cm.steampowered.com
+DOMAIN-SUFFIX,steamusercontent.com
