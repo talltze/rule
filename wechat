@@ -1,0 +1,42 @@
+# NAME: WeChat
+# DESCRIPTION: 微信、WeChat 国际版、小程序、微信支付、朋友圈与视频号分流规则
+# UPDATED: 2026-12
+
+# === 核心通讯与国际版 ===
+DOMAIN-SUFFIX,wechat.com
+DOMAIN-SUFFIX,weixin.com
+DOMAIN-SUFFIX,weixin.qq.com
+DOMAIN-SUFFIX,weixinbridge.com
+DOMAIN-SUFFIX,weixinsxy.com
+DOMAIN-SUFFIX,wx.qq.com
+DOMAIN-SUFFIX,wx2.qq.com
+DOMAIN-SUFFIX,wx8.qq.com
+DOMAIN-SUFFIX,wxapp.tc.qq.com
+
+# === 微信小程序 ===
+DOMAIN-SUFFIX,servicewechat.com
+
+# === 微信支付（含 WeChat Pay HK）===
+DOMAIN-SUFFIX,tenpay.com
+DOMAIN-SUFFIX,wechatpay.cn
+DOMAIN-SUFFIX,wechatpay.com
+DOMAIN-SUFFIX,wechatpay.hk
+
+# === 公众号、朋友圈、头像与视频号媒体 ===
+DOMAIN,wx.qlogo.cn
+DOMAIN,thirdwx.qlogo.cn
+DOMAIN,mmbiz.qpic.cn
+DOMAIN,mmbiz.qlogo.cn
+DOMAIN,mmsns.qpic.cn
+DOMAIN,shmmsns.qpic.cn
+DOMAIN,szmmsns.qpic.cn
+DOMAIN,mpvideo.qpic.cn
+DOMAIN,vweixinf.tc.qq.com
+DOMAIN,vweixinthumb.tc.qq.com
+DOMAIN-SUFFIX,finder.video.qq.com
+DOMAIN-SUFFIX,wxsnsdy.tc.qq.com
+DOMAIN-SUFFIX,wxsnsdythumb.tc.qq.com
+DOMAIN-SUFFIX,vweixinf.tc.qq.com
+
+# === 可选：企业微信（不用可保持注释）===
+# DOMAIN-SUFFIX,wework.qq.com
