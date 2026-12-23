@@ -2,7 +2,6 @@
   "allowed_types": [
     "DOMAIN",
     "DOMAIN-SUFFIX",
-    "DOMAIN-KEYWORD",
     "IP-CIDR",
     "IP-CIDR6",
     "IP-ASN",
@@ -10,7 +9,26 @@
   ],
   "global_exclude": [
     "DOMAIN,challenges.cloudflare.com",
-    "DOMAIN-SUFFIX,challenges.cloudflare.com"
+    "DOMAIN-SUFFIX,challenges.cloudflare.com",
+    "DOMAIN,browser-intake-datadoghq.com",
+    "DOMAIN-SUFFIX,browser-intake-datadoghq.com",
+    "DOMAIN,static.cloudflareinsights.com",
+    "DOMAIN-SUFFIX,static.cloudflareinsights.com",
+    "DOMAIN-SUFFIX,algolia.net",
+    "DOMAIN-SUFFIX,api.statsig.com",
+    "DOMAIN-SUFFIX,auth0.com",
+    "DOMAIN-SUFFIX,cookielaw.org",
+    "DOMAIN-SUFFIX,events.statsigapi.net",
+    "DOMAIN-SUFFIX,featuregates.org",
+    "DOMAIN-SUFFIX,intercom.io",
+    "DOMAIN-SUFFIX,intercomcdn.com",
+    "DOMAIN-SUFFIX,launchdarkly.com",
+    "DOMAIN-SUFFIX,observeit.net",
+    "DOMAIN-SUFFIX,onetrust.com",
+    "DOMAIN-SUFFIX,segment.io",
+    "DOMAIN-SUFFIX,sentry.io",
+    "DOMAIN-SUFFIX,stripe.com",
+    "DOMAIN-SUFFIX,us-west-2.amazonaws.com"
   ],
   "rules": {
     "openai": {
@@ -18,6 +36,7 @@
         "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/OpenAI/OpenAI.list"
       ],
       "exclude_types": ["IP-CIDR", "IP-CIDR6", "IP-ASN"],
+      "exclude": [],
       "dedupe_against": []
     },
     "anthropic": {
@@ -25,6 +44,7 @@
         "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Claude/Claude.list"
       ],
       "exclude_types": ["IP-CIDR", "IP-CIDR6", "IP-ASN"],
+      "exclude": [],
       "dedupe_against": []
     },
     "gemini": {
@@ -32,6 +52,10 @@
         "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Gemini/Gemini.list"
       ],
       "exclude_types": ["IP-CIDR", "IP-CIDR6", "IP-ASN"],
+      "exclude": [
+        "DOMAIN-SUFFIX,apis.google.com",
+        "DOMAIN,apis.google.com"
+      ],
       "dedupe_against": []
     },
     "grok": {
@@ -39,6 +63,7 @@
         "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/xai.list"
       ],
       "exclude_types": ["IP-CIDR", "IP-CIDR6", "IP-ASN"],
+      "exclude": [],
       "dedupe_against": []
     },
     "cloudflare": {
@@ -46,6 +71,7 @@
         "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Cloudflare/Cloudflare.list"
       ],
       "exclude_types": ["IP-CIDR", "IP-CIDR6", "IP-ASN"],
+      "exclude": [],
       "dedupe_against": []
     },
     "github": {
@@ -53,6 +79,7 @@
         "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/GitHub/GitHub.list"
       ],
       "exclude_types": ["IP-CIDR", "IP-CIDR6", "IP-ASN"],
+      "exclude": [],
       "dedupe_against": []
     },
     "google": {
@@ -60,6 +87,7 @@
         "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Google/Google.list"
       ],
       "exclude_types": ["IP-CIDR", "IP-CIDR6", "IP-ASN"],
+      "exclude": [],
       "dedupe_against": ["gemini", "youtube", "youtubemusic"]
     },
     "meta": {
@@ -70,6 +98,7 @@
         "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Whatsapp/Whatsapp.list"
       ],
       "exclude_types": ["IP-CIDR", "IP-CIDR6", "IP-ASN"],
+      "exclude": [],
       "dedupe_against": []
     },
     "netflix": {
@@ -77,6 +106,7 @@
         "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Netflix/Netflix.list"
       ],
       "exclude_types": ["IP-CIDR", "IP-CIDR6", "IP-ASN"],
+      "exclude": [],
       "dedupe_against": []
     },
     "paypal": {
@@ -84,6 +114,7 @@
         "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/PayPal/PayPal.list"
       ],
       "exclude_types": ["IP-CIDR", "IP-CIDR6", "IP-ASN"],
+      "exclude": [],
       "dedupe_against": []
     },
     "spotify": {
@@ -91,6 +122,7 @@
         "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Spotify/Spotify.list"
       ],
       "exclude_types": ["IP-CIDR", "IP-CIDR6", "IP-ASN"],
+      "exclude": [],
       "dedupe_against": []
     },
     "steam": {
@@ -98,6 +130,10 @@
         "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Steam/Steam.list"
       ],
       "exclude_types": ["IP-CIDR", "IP-CIDR6", "IP-ASN"],
+      "exclude": [
+        "DOMAIN-SUFFIX,steamcontent.tnkjmec.com",
+        "DOMAIN,steamcontent.tnkjmec.com"
+      ],
       "dedupe_against": ["steamcn"]
     },
     "steamcn": {
@@ -105,6 +141,7 @@
         "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/SteamCN/SteamCN.list"
       ],
       "exclude_types": ["IP-CIDR", "IP-CIDR6", "IP-ASN"],
+      "exclude": [],
       "dedupe_against": []
     },
     "telegram": {
@@ -112,6 +149,7 @@
         "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Telegram/Telegram.list"
       ],
       "exclude_types": [],
+      "exclude": [],
       "dedupe_against": []
     },
     "tiktok": {
@@ -119,6 +157,13 @@
         "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/TikTok/TikTok.list"
       ],
       "exclude_types": ["IP-CIDR", "IP-CIDR6", "IP-ASN"],
+      "exclude": [
+        "DOMAIN-SUFFIX,snssdk.com",
+        "DOMAIN-SUFFIX,ipstatp.com",
+        "DOMAIN-SUFFIX,trae.ai",
+        "DOMAIN,trae-api-sg.mchost.guru",
+        "DOMAIN-SUFFIX,marscode.com"
+      ],
       "dedupe_against": []
     },
     "wechat": {
@@ -126,6 +171,10 @@
         "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/WeChat/WeChat.list"
       ],
       "exclude_types": ["IP-CIDR", "IP-CIDR6", "IP-ASN"],
+      "exclude": [
+        "DOMAIN,btrace.qq.com",
+        "DOMAIN-SUFFIX,btrace.qq.com"
+      ],
       "dedupe_against": []
     },
     "x": {
@@ -133,6 +182,7 @@
         "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Twitter/Twitter.list"
       ],
       "exclude_types": ["IP-CIDR", "IP-CIDR6", "IP-ASN"],
+      "exclude": [],
       "dedupe_against": ["grok"]
     },
     "youtube": {
@@ -140,6 +190,7 @@
         "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/YouTube/YouTube.list"
       ],
       "exclude_types": ["IP-CIDR", "IP-CIDR6", "IP-ASN"],
+      "exclude": [],
       "dedupe_against": ["youtubemusic"]
     },
     "youtubemusic": {
@@ -147,6 +198,7 @@
         "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/YouTubeMusic/YouTubeMusic.list"
       ],
       "exclude_types": ["IP-CIDR", "IP-CIDR6", "IP-ASN"],
+      "exclude": [],
       "dedupe_against": []
     }
   }
