@@ -1,5 +1,5 @@
 # NAME: TikTok
-# DESCRIPTION: TikTok 全量分流（API + 风控 + 媒体 CDN 合并版）
+# DESCRIPTION: TikTok 全量分流（兼容 Ame 亚洲版 & musically 欧美/全球版，API + 风控 + 媒体 CDN 合并版）
 # UPDATED: 2026-12
 
 # === 核心与分区接口 ===
@@ -7,14 +7,20 @@ DOMAIN-SUFFIX,tiktok.com
 DOMAIN-SUFFIX,tiktokv.com
 DOMAIN-SUFFIX,tiktokv.us
 DOMAIN-SUFFIX,tiktokv.eu
+DOMAIN-SUFFIX,tiktokv.org
+DOMAIN-SUFFIX,tiktokvapp.com
 DOMAIN-SUFFIX,tiktokw.us
 DOMAIN-SUFFIX,tiktokw.eu
 DOMAIN-SUFFIX,tik-tokapi.com
 DOMAIN-SUFFIX,tiktokapis.com
 DOMAIN-SUFFIX,tiktokd.org
 DOMAIN-SUFFIX,tiktokd.net
+DOMAIN-SUFFIX,tiktok-row.net
 DOMAIN-SUFFIX,tiktokglobalshop.com
 DOMAIN-SUFFIX,tiktokglobalshopv.com
+DOMAIN-SUFFIX,ttoverseaus.net
+DOMAIN-SUFFIX,ttoversea.net
+DOMAIN-SUFFIX,ttwebview.com
 
 # === 视频、图片、特效与直播 CDN ===
 DOMAIN-SUFFIX,tiktokcdn.com
@@ -22,8 +28,10 @@ DOMAIN-SUFFIX,tiktokcdn-us.com
 DOMAIN-SUFFIX,tiktokcdn-eu.com
 DOMAIN-SUFFIX,tiktokcdn-eu.net
 DOMAIN-SUFFIX,tiktokcdn-in.com
+DOMAIN-SUFFIX,tiktokeu-cdn.com
 DOMAIN-SUFFIX,tiktokrow-cdn.com
 DOMAIN-SUFFIX,tik-tokcdn.com
+DOMAIN-SUFFIX,ttcdn-us.com
 DOMAIN-SUFFIX,ttlivecdn.com
 DOMAIN-SUFFIX,tiktokcdn-liveplay.myqcloud.com
 DOMAIN-SUFFIX,ibyteimg.com
@@ -31,6 +39,8 @@ DOMAIN-SUFFIX,ibytedtos.com
 DOMAIN-SUFFIX,muscdn.com
 DOMAIN-SUFFIX,ttwstatic.com
 DOMAIN-SUFFIX,byteeffecttos-g.com
+DOMAIN-SUFFIX,byteeffecttos-us.com
+DOMAIN-SUFFIX,byteeffecttos-eu.com
 DOMAIN-SUFFIX,bytefcdn-oversea.com
 DOMAIN-SUFFIX,bytefcdn-ttpeu.com
 DOMAIN-SUFFIX,byteintlstatic.com
@@ -39,16 +49,22 @@ DOMAIN-SUFFIX,byteintlstatic.com
 DOMAIN-SUFFIX,byteoversea.com
 DOMAIN-SUFFIX,byteoversea.net
 DOMAIN-SUFFIX,byteintl.com
+DOMAIN-SUFFIX,byteintl.net
 DOMAIN-SUFFIX,byteintlapi.com
 DOMAIN-SUFFIX,bytegecko-i18n.com
 DOMAIN-SUFFIX,bytedapm.com
+DOMAIN-SUFFIX,ibytedapm.com
 DOMAIN-SUFFIX,byteglb.com
 DOMAIN-SUFFIX,isnssdk.com
 DOMAIN-SUFFIX,sgsnssdk.com
 DOMAIN-SUFFIX,sgpstatp.com
+DOMAIN-SUFFIX,ipstatp.com
 DOMAIN-SUFFIX,musical.ly
 
-# === 兜底关键字 ===
+# === 兜底关键字与 UA ===
 DOMAIN-KEYWORD,tiktok
 DOMAIN-KEYWORD,musical.ly
+DOMAIN-KEYWORD,musically
 USER-AGENT,TikTok*
+USER-AGENT,Musical.ly*
+USER-AGENT,com.zhiliaoapp.musically*
