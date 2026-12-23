@@ -5,6 +5,9 @@
 DOMAIN-SUFFIX,x.com
 DOMAIN-SUFFIX,twitter.com
 DOMAIN-SUFFIX,twimg.com
+DOMAIN-SUFFIX,twimg.co
+DOMAIN-SUFFIX,twimg.org
+DOMAIN-SUFFIX,twvid.com
 DOMAIN-SUFFIX,t.co
 DOMAIN-SUFFIX,twttr.com
 DOMAIN-SUFFIX,twttr.net

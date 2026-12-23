@@ -11,6 +11,7 @@ DOMAIN-SUFFIX,spotifycdn.com
 DOMAIN-SUFFIX,spotifycdn.net
 DOMAIN-SUFFIX,spotify.design
 DOMAIN-SUFFIX,spotify.link
+DOMAIN-SUFFIX,spotify.app.link
 DOMAIN-SUFFIX,spotify-everywhere.com
 DOMAIN-SUFFIX,spotifycharts.com
 DOMAIN-SUFFIX,spotifycodes.com
@@ -30,3 +31,5 @@ DOMAIN,spotify.map.fastlylb.net
 DOMAIN,cdn-spotify-experiments.conductrics.com
 DOMAIN-KEYWORD,-spotify-com
 DOMAIN-KEYWORD,spotify.com
+DOMAIN-SUFFIX,spotify-com.akamaized.net
+USER-AGENT,Spotify*

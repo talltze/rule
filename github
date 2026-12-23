@@ -23,6 +23,9 @@ DOMAIN-SUFFIX,myoctocat.com
 DOMAIN-SUFFIX,thegithubshop.com
 DOMAIN-SUFFIX,rawgit.com
 DOMAIN-SUFFIX,rawgithub.com
+DOMAIN-SUFFIX,repo.new
+DOMAIN-SUFFIX,npmjs.com
+DOMAIN-SUFFIX,npmjs.org
 
 # === S3 发布包与用户附件托管 ===
 DOMAIN,github-cloud.s3.amazonaws.com

@@ -4,6 +4,7 @@
 
 # === 核心通讯与国际版 ===
 DOMAIN-SUFFIX,wechat.com
+DOMAIN-SUFFIX,wechatlegal.net
 DOMAIN-SUFFIX,weixin.com
 DOMAIN-SUFFIX,weixin.qq.com
 DOMAIN-SUFFIX,weixinbridge.com
@@ -31,12 +32,13 @@ DOMAIN,mmsns.qpic.cn
 DOMAIN,shmmsns.qpic.cn
 DOMAIN,szmmsns.qpic.cn
 DOMAIN,mpvideo.qpic.cn
-DOMAIN,vweixinf.tc.qq.com
+DOMAIN,weixin110.qq.com
 DOMAIN-SUFFIX,finder.video.qq.com
 DOMAIN-SUFFIX,wxsnsdy.tc.qq.com
 DOMAIN-SUFFIX,wxsnsdythumb.tc.qq.com
 DOMAIN-SUFFIX,vweixinf.tc.qq.com
 USER-AGENT,MicroMessenger*
+USER-AGENT,WeChat*
 
 # === 可选：企业微信（不用可保持注释）===
 # DOMAIN-SUFFIX,wework.qq.com
