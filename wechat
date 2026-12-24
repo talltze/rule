@@ -41,4 +41,4 @@ USER-AGENT,MicroMessenger*
 USER-AGENT,WeChat*
 
 # === 可选：企业微信（不用可保持注释）===
-# DOMAIN-SUFFIX,wework.qq.com
+DOMAIN-SUFFIX,wework.qq.com
