@@ -1,4 +1,4 @@
-# Rules
+# Rule
 
 自用精简网络分流规则集，兼容 **Loon**、**Clash / Mihomo** 与 **Surge**。  
 Curated, traffic-verified proxy rulesets compatible with **Loon**, **Clash / Mihomo**, and **Surge**.
@@ -10,63 +10,63 @@ Curated, traffic-verified proxy rulesets compatible with **Loon**, **Clash / Mih
 
 ## Ruleset Index / 规则清单
 
-Raw base URL: https://raw.githubusercontent.com/talltze/rules/main/<file>
+Raw base URL: https://raw.githubusercontent.com/talltze/rule/main/<file>
 
 ### AI Services / AI 服务
 
 | File | Description | Raw |
 | :--- | :--- | :--- |
-| [OpenAI](./openai) | OpenAI / ChatGPT / Sora | [Raw](https://raw.githubusercontent.com/talltze/rules/main/openai) |
-| [Anthropic](./anthropic) | Anthropic / Claude | [Raw](https://raw.githubusercontent.com/talltze/rules/main/anthropic) |
-| [Gemini](./gemini) | Google Gemini / AI Studio / Antigravity | [Raw](https://raw.githubusercontent.com/talltze/rules/main/gemini) |
-| [Grok](./grok) | xAI / Grok | [Raw](https://raw.githubusercontent.com/talltze/rules/main/grok) |
-| [Siri AI](./siriai) | Apple Intelligence / Siri AI | [Raw](https://raw.githubusercontent.com/talltze/rules/main/siriai) |
+| [OpenAI](./openai) | OpenAI / ChatGPT / Sora | [Raw](https://raw.githubusercontent.com/talltze/rule/main/openai) |
+| [Anthropic](./anthropic) | Anthropic / Claude | [Raw](https://raw.githubusercontent.com/talltze/rule/main/anthropic) |
+| [Gemini](./gemini) | Google Gemini / AI Studio / Antigravity | [Raw](https://raw.githubusercontent.com/talltze/rule/main/gemini) |
+| [Grok](./grok) | xAI / Grok | [Raw](https://raw.githubusercontent.com/talltze/rule/main/grok) |
+| [Siri AI](./siriai) | Apple Intelligence / Siri AI | [Raw](https://raw.githubusercontent.com/talltze/rule/main/siriai) |
 
 ### Finance & Banking / 金融与银行
 
 | File | Description | Raw |
 | :--- | :--- | :--- |
-| [Financial](./financial) | Hong Kong Banks (Traditional & All 8 Digital Banks) / 香港主流传统银行与全部 8 家数字银行 | [Raw](https://raw.githubusercontent.com/talltze/rules/main/financial) |
-| [Wise](./wise) | Wise (formerly TransferWise) | [Raw](https://raw.githubusercontent.com/talltze/rules/main/wise) |
-| [PayPal](./paypal) | PayPal | [Raw](https://raw.githubusercontent.com/talltze/rules/main/paypal) |
+| [Financial](./financial) | Hong Kong Banks (Traditional & All 8 Digital Banks) / 香港主流传统银行与全部 8 家数字银行 | [Raw](https://raw.githubusercontent.com/talltze/rule/main/financial) |
+| [Wise](./wise) | Wise (formerly TransferWise) | [Raw](https://raw.githubusercontent.com/talltze/rule/main/wise) |
+| [PayPal](./paypal) | PayPal | [Raw](https://raw.githubusercontent.com/talltze/rule/main/paypal) |
 
 ### Streaming & Social / 流媒体与社交
 
 | File | Description | Raw |
 | :--- | :--- | :--- |
-| [YouTube](./youtube) | YouTube | [Raw](https://raw.githubusercontent.com/talltze/rules/main/youtube) |
-| [YouTubeMusic](./youtubemusic) | YouTube Music | [Raw](https://raw.githubusercontent.com/talltze/rules/main/youtubemusic) |
-| [Netflix](./netflix) | Netflix | [Raw](https://raw.githubusercontent.com/talltze/rules/main/netflix) |
-| [Spotify](./spotify) | Spotify | [Raw](https://raw.githubusercontent.com/talltze/rules/main/spotify) |
-| [TikTok](./tiktok) | TikTok | [Raw](https://raw.githubusercontent.com/talltze/rules/main/tiktok) |
-| [Meta](./meta) | Meta / Facebook / Instagram / Threads / WhatsApp | [Raw](https://raw.githubusercontent.com/talltze/rules/main/meta) |
-| [Muse](./muse) | Meta AI / Muse / Ray-Ban Meta | [Raw](https://raw.githubusercontent.com/talltze/rules/main/muse) |
-| [X](./x) | X (Twitter) | [Raw](https://raw.githubusercontent.com/talltze/rules/main/x) |
-| [Telegram](./telegram) | Telegram | [Raw](https://raw.githubusercontent.com/talltze/rules/main/telegram) |
-| [WeChat](./wechat) | WeChat / 微信（含海外加速域名与直连兜底） | [Raw](https://raw.githubusercontent.com/talltze/rules/main/wechat) |
+| [YouTube](./youtube) | YouTube | [Raw](https://raw.githubusercontent.com/talltze/rule/main/youtube) |
+| [YouTubeMusic](./youtubemusic) | YouTube Music | [Raw](https://raw.githubusercontent.com/talltze/rule/main/youtubemusic) |
+| [Netflix](./netflix) | Netflix | [Raw](https://raw.githubusercontent.com/talltze/rule/main/netflix) |
+| [Spotify](./spotify) | Spotify | [Raw](https://raw.githubusercontent.com/talltze/rule/main/spotify) |
+| [TikTok](./tiktok) | TikTok | [Raw](https://raw.githubusercontent.com/talltze/rule/main/tiktok) |
+| [Meta](./meta) | Meta / Facebook / Instagram / Threads / WhatsApp | [Raw](https://raw.githubusercontent.com/talltze/rule/main/meta) |
+| [Muse](./muse) | Meta AI / Muse / Ray-Ban Meta | [Raw](https://raw.githubusercontent.com/talltze/rule/main/muse) |
+| [X](./x) | X (Twitter) | [Raw](https://raw.githubusercontent.com/talltze/rule/main/x) |
+| [Telegram](./telegram) | Telegram | [Raw](https://raw.githubusercontent.com/talltze/rule/main/telegram) |
+| [WeChat](./wechat) | WeChat / 微信（含海外加速域名与直连兜底） | [Raw](https://raw.githubusercontent.com/talltze/rule/main/wechat) |
 
 ### Gaming / 游戏
 
 | File | Description | Raw |
 | :--- | :--- | :--- |
-| [Steam](./steam) | Steam Store & Community | [Raw](https://raw.githubusercontent.com/talltze/rules/main/steam) |
-| [SteamCN](./steamcn) | Steam CN Download & Direct | [Raw](https://raw.githubusercontent.com/talltze/rules/main/steamcn) |
+| [Steam](./steam) | Steam Store & Community | [Raw](https://raw.githubusercontent.com/talltze/rule/main/steam) |
+| [SteamCN](./steamcn) | Steam CN Download & Direct | [Raw](https://raw.githubusercontent.com/talltze/rule/main/steamcn) |
 
 ### Core & Infrastructure / 基础服务
 
 | File | Description | Raw |
 | :--- | :--- | :--- |
-| [Google](./google) | Google Services | [Raw](https://raw.githubusercontent.com/talltze/rules/main/google) |
-| [GitHub](./github) | GitHub | [Raw](https://raw.githubusercontent.com/talltze/rules/main/github) |
-| [Cloudflare](./cloudflare) | Cloudflare | [Raw](https://raw.githubusercontent.com/talltze/rules/main/cloudflare) |
+| [Google](./google) | Google Services | [Raw](https://raw.githubusercontent.com/talltze/rule/main/google) |
+| [GitHub](./github) | GitHub | [Raw](https://raw.githubusercontent.com/talltze/rule/main/github) |
+| [Cloudflare](./cloudflare) | Cloudflare | [Raw](https://raw.githubusercontent.com/talltze/rule/main/cloudflare) |
 
 ### Custom & Utility / 专项规则
 
 | File | Description | Raw |
 | :--- | :--- | :--- |
-| [Antisnapback](./antisnapback) | Anti-Snapback / 防止定位或区服回弹 | [Raw](https://raw.githubusercontent.com/talltze/rules/main/antisnapback) |
-| [DouYinAPI](./douyinapi) | DouYin API | [Raw](https://raw.githubusercontent.com/talltze/rules/main/douyinapi) |
-| [XiaoHongShuAPI](./xiaohongshuapi) | XiaoHongShu API | [Raw](https://raw.githubusercontent.com/talltze/rules/main/xiaohongshuapi) |
+| [Antisnapback](./antisnapback) | Anti-Snapback / 防止定位或区服回弹 | [Raw](https://raw.githubusercontent.com/talltze/rule/main/antisnapback) |
+| [DouYinAPI](./douyinapi) | DouYin API | [Raw](https://raw.githubusercontent.com/talltze/rule/main/douyinapi) |
+| [XiaoHongShuAPI](./xiaohongshuapi) | XiaoHongShu API | [Raw](https://raw.githubusercontent.com/talltze/rule/main/xiaohongshuapi) |
 
 ---
 
@@ -76,8 +76,8 @@ Raw base URL: https://raw.githubusercontent.com/talltze/rules/main/<file>
 
 `ini
 [Remote Rule]
-https://raw.githubusercontent.com/talltze/rules/main/financial, policy=DIRECT, tag=Financial, enabled=true
-https://raw.githubusercontent.com/talltze/rules/main/openai, policy=AI, tag=OpenAI, enabled=true
+https://raw.githubusercontent.com/talltze/rule/main/financial, policy=DIRECT, tag=Financial, enabled=true
+https://raw.githubusercontent.com/talltze/rule/main/openai, policy=AI, tag=OpenAI, enabled=true
 `
 
 ### Clash / Mihomo
@@ -88,7 +88,7 @@ rule-providers:
     type: http
     behavior: classical
     format: text
-    url: "https://raw.githubusercontent.com/talltze/rules/main/financial"
+    url: "https://raw.githubusercontent.com/talltze/rule/main/financial"
     path: ./ruleset/financial.list
     interval: 86400
 `
