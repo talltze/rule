@@ -49,31 +49,38 @@ DOMAIN-SUFFIX,icbc.com.hk
 DOMAIN-SUFFIX,cmbwinglungbank.com
 DOMAIN-SUFFIX,winglungbank.com
 
-# === 其他香港主流传统银行 ===
 # DBS HK (星展银行香港)
 DOMAIN-SUFFIX,dbs.com.hk
 DOMAIN-SUFFIX,dbs.com
+
 # BEA (东亚银行)
 DOMAIN-SUFFIX,hkbea.com
 DOMAIN-SUFFIX,hkbea.com.hk
+
 # Citibank HK (花旗银行香港)
 DOMAIN-SUFFIX,citibank.com.hk
 DOMAIN-SUFFIX,citibank.hk
 DOMAIN-SUFFIX,citi.com
+
 # CCB Asia (建行亚洲)
 DOMAIN-SUFFIX,asia.ccb.com
+
 # Bank of Communications HK (交通银行香港)
 DOMAIN-SUFFIX,bankcomm.com.hk
 DOMAIN-SUFFIX,hk.bankcomm.com
+
 # OCBC HK (华侨银行香港)
 DOMAIN-SUFFIX,ocbc.com.hk
 # Dah Sing Bank (大新银行)
 DOMAIN-SUFFIX,dahsing.com
 DOMAIN-SUFFIX,dahsing.com.hk
+
 # Nanyang Commercial Bank (南洋商业银行)
 DOMAIN-SUFFIX,ncb.com.hk
+
 # Chong Hing Bank (创兴银行)
 DOMAIN-SUFFIX,chbank.com
+
 # Shanghai Commercial Bank (上海商业银行)
 DOMAIN-SUFFIX,shacombank.com.hk
 
