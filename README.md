@@ -17,10 +17,10 @@ Raw base URL: https://raw.githubusercontent.com/talltze/rules/main/<file>
 | File | Description | Raw |
 | :--- | :--- | :--- |
 | [openai](./openai) | OpenAI / ChatGPT / Sora | [Raw](https://raw.githubusercontent.com/talltze/rules/main/openai) |
-| [nthropic](./anthropic) | Anthropic / Claude | [Raw](https://raw.githubusercontent.com/talltze/rules/main/anthropic) |
-| [gemini](./gemini) | Google Gemini / AI Studio / Antigravity | [Raw](https://raw.githubusercontent.com/talltze/rules/main/gemini) |
-| [grok](./grok) | xAI / Grok | [Raw](https://raw.githubusercontent.com/talltze/rules/main/grok) |
-| [siriai](./siriai) | Apple Intelligence / Siri AI | [Raw](https://raw.githubusercontent.com/talltze/rules/main/siriai) |
+| [Anthropic](./anthropic) | Anthropic / Claude | [Raw](https://raw.githubusercontent.com/talltze/rules/main/anthropic) |
+| [Gemini](./gemini) | Google Gemini / AI Studio / Antigravity | [Raw](https://raw.githubusercontent.com/talltze/rules/main/gemini) |
+| [Grok](./grok) | xAI / Grok | [Raw](https://raw.githubusercontent.com/talltze/rules/main/grok) |
+| [Siri AI](./siriai) | Apple Intelligence / Siri AI | [Raw](https://raw.githubusercontent.com/talltze/rules/main/siriai) |
 
 ### Finance & Banking / 金融与银行
 
