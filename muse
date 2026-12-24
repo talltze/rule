@@ -15,6 +15,7 @@ DOMAIN-SUFFIX,metaaivm.com
 # === 精确认证与 Graph 接口（抢在下方 Meta 的 meta.com 之前命中）===
 DOMAIN,auth.meta.com
 DOMAIN,meta.graph.meta.com
+DOMAIN,ar.graph.meta.com
 DOMAIN,ep7.facebook.com
 
 # === Meta OHTTP 隐私网关与中继 (Fastly) ===
