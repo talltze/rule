@@ -26,7 +26,7 @@ Raw base URL: https://raw.githubusercontent.com/talltze/rules/main/<file>
 
 | File | Description | Raw |
 | :--- | :--- | :--- |
-| [inancial](./financial) | Hong Kong Banks (Traditional & All 8 Digital Banks) / 香港主流传统银行与全部 8 家数字银行 | [Raw](https://raw.githubusercontent.com/talltze/rules/main/financial) |
+| [Financial](./financial) | Hong Kong Banks (Traditional & All 8 Digital Banks) / 香港主流传统银行与全部 8 家数字银行 | [Raw](https://raw.githubusercontent.com/talltze/rules/main/financial) |
 | [wise](./wise) | Wise (formerly TransferWise) | [Raw](https://raw.githubusercontent.com/talltze/rules/main/wise) |
 | [paypal](./paypal) | PayPal | [Raw](https://raw.githubusercontent.com/talltze/rules/main/paypal) |
 
