@@ -1,0 +1,11 @@
+# Speedtest by Ookla 分流规则
+DOMAIN-KEYWORD,speedtest
+DOMAIN-SUFFIX,ookla.com
+DOMAIN-SUFFIX,ooklaserver.net
+DOMAIN-SUFFIX,speedtest.net
+DOMAIN-SUFFIX,speedtestcustom.com
+DOMAIN-SUFFIX,cdnst.net
+DOMAIN-SUFFIX,cellmaps.com
+DOMAIN-SUFFIX,ekahau.com
+DOMAIN-SUFFIX,ekahau.cloud
+USER-AGENT,SpeedTest*
