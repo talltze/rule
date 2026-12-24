@@ -1,5 +1,5 @@
 # NAME: Financial
-# DESCRIPTION: HSBC HK / CNCBI / ZA Bank / Wise
+# DESCRIPTION: HSBC HK / CNCBI / ZA Bank
 # UPDATED: 2026-12
 
 # === HSBC HK (含 PayMe 与在线客服) ===
@@ -36,11 +36,3 @@ DOMAIN-SUFFIX,zabank.com
 DOMAIN-SUFFIX,zabank.com.hk
 DOMAIN-SUFFIX,zatech.com
 DOMAIN,ir-sdk.guardease.com
-
-# === Wise (原 TransferWise) ===
-DOMAIN-SUFFIX,wise.com
-DOMAIN-SUFFIX,transferwise.com
-DOMAIN-SUFFIX,wise-assets.com
-DOMAIN-SUFFIX,wise.tech
-DOMAIN-SUFFIX,transferwise.tech
-DOMAIN,tw-avatar.s3.eu-central-1.amazonaws.com
