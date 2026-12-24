@@ -35,6 +35,7 @@ DOMAIN-SUFFIX,zaticdn.com
 DOMAIN-SUFFIX,zabank.com
 DOMAIN-SUFFIX,zabank.com.hk
 DOMAIN-SUFFIX,zatech.com
+DOMAIN,ir-sdk.guardease.com
 
 # === Wise (原 TransferWise) ===
 DOMAIN-SUFFIX,wise.com
