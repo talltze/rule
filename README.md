@@ -26,7 +26,7 @@ Raw base URL: https://raw.githubusercontent.com/talltze/rules/main/<file>
 
 | File | Description | Raw |
 | :--- | :--- | :--- |
-| [Financial](./financial) | Hong Kong Banks (Traditional & All 8 Digital Banks) / 香港主流传统银行与全部 8 家数字银行 | [Raw](https://raw.githubusercontent.com/talltze/rules/main/financial) |
+| [Financial](./financial) | Hong Kong Banks (Traditional & All 8 Digital Banks) / 香港主流传统银行与全部 8 家数字银行 | [Raw](https://raw.githubusercontent.com/talltze/rules/main/financial) |
 | [Wise](./wise) | Wise (formerly TransferWise) | [Raw](https://raw.githubusercontent.com/talltze/rules/main/wise) |
 | [PayPal](./paypal) | PayPal | [Raw](https://raw.githubusercontent.com/talltze/rules/main/paypal) |
 
@@ -65,8 +65,8 @@ Raw base URL: https://raw.githubusercontent.com/talltze/rules/main/<file>
 | File | Description | Raw |
 | :--- | :--- | :--- |
 | [Antisnapback](./antisnapback) | Anti-Snapback / 防止定位或区服回弹 | [Raw](https://raw.githubusercontent.com/talltze/rules/main/antisnapback) |
-| [DouYinAPI](./douyinapi) | Douyin API | [Raw](https://raw.githubusercontent.com/talltze/rules/main/douyinapi) |
-| [XiaoHongShuAPI](./xiaohongshuapi) | Xiaohongshu API | [Raw](https://raw.githubusercontent.com/talltze/rules/main/xiaohongshuapi) |
+| [DouYinAPI](./douyinapi) | DouYin API | [Raw](https://raw.githubusercontent.com/talltze/rules/main/douyinapi) |
+| [XiaoHongShuAPI](./xiaohongshuapi) | XiaoHongShu API | [Raw](https://raw.githubusercontent.com/talltze/rules/main/xiaohongshuapi) |
 
 ---
 
