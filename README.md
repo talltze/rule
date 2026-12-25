@@ -70,6 +70,7 @@ Raw base URL: https://raw.githubusercontent.com/talltze/rule/main/<file>
 | [XiaoHongShuAPI](./xiaohongshuapi) | XiaoHongShu API | [Raw](https://raw.githubusercontent.com/talltze/rule/main/xiaohongshuapi) |
 | [TieBaAPI](./tiebaapi) | TieBa API | [Raw](https://raw.githubusercontent.com/talltze/rule/main/tiebaapi) |
 | [BiliBiliAPI](./bilibiliapi) | BiliBili API | [Raw](https://raw.githubusercontent.com/talltze/rule/main/bilibiliapi) |
+| [WeiBoAPI](./weiboapi) | WeiBo API | [Raw](https://raw.githubusercontent.com/talltze/rule/main/weiboapi) |
 
 ---
 
