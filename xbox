@@ -1,0 +1,43 @@
+# NAME: Xbox
+# DESCRIPTION: Xbox 商店、Xbox Live、Game Pass、xCloud 与第一方工作室服务
+# UPDATED: 2026-12
+
+# === Xbox 核心站点、Xbox Live 与 Game Pass ===
+DOMAIN-SUFFIX,xbox.com
+DOMAIN-SUFFIX,xbox.co
+DOMAIN-SUFFIX,xbox.eu
+DOMAIN-SUFFIX,xbox.org
+DOMAIN-SUFFIX,xboxlive.com
+DOMAIN-SUFFIX,xboxservices.com
+DOMAIN-SUFFIX,xboxab.com
+DOMAIN-SUFFIX,xboxab.net
+DOMAIN-SUFFIX,xboxgamepass.com
+DOMAIN-SUFFIX,xboxgamestudios.com
+DOMAIN-SUFFIX,xboxplayanywhere.com
+DOMAIN-SUFFIX,xboxstudios.com
+DOMAIN-SUFFIX,xboxone.com
+DOMAIN-SUFFIX,xboxone.eu
+DOMAIN-SUFFIX,xbox360.com
+DOMAIN-SUFFIX,xbox360.co
+DOMAIN-SUFFIX,xbox360.eu
+DOMAIN-SUFFIX,xbox360.org
+DOMAIN-SUFFIX,gamepass.com
+DOMAIN-SUFFIX,xcloud.com
+DOMAIN-SUFFIX,renovacionxboxlive.com
+
+# === 第一方工作室与云联机服务 ===
+DOMAIN-SUFFIX,playfab.com
+DOMAIN-SUFFIX,playfabapi.com
+DOMAIN-SUFFIX,forzamotorsport.net
+DOMAIN-SUFFIX,forzaracingchampionship.com
+DOMAIN-SUFFIX,forzarc.com
+DOMAIN-SUFFIX,halowaypoint.com
+DOMAIN-SUFFIX,flightsimulator.com
+DOMAIN-SUFFIX,seaofthieves.com
+DOMAIN-SUFFIX,orithegame.com
+DOMAIN-SUFFIX,tellmewhygame.com
+DOMAIN-SUFFIX,minecraft.net
+DOMAIN-SUFFIX,minecraftservices.com
+DOMAIN-SUFFIX,mojang.com
+DOMAIN-SUFFIX,bethesda.net
+DOMAIN-SUFFIX,bethsoft.com

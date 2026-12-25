@@ -51,6 +51,7 @@ Raw base URL: https://raw.githubusercontent.com/talltze/rule/main/<file>
 | :--- | :--- | :--- |
 | [Steam](./steam) | Steam Store & Community | [Raw](https://raw.githubusercontent.com/talltze/rule/main/steam) |
 | [SteamCN](./steamcn) | Steam CN Download & Direct | [Raw](https://raw.githubusercontent.com/talltze/rule/main/steamcn) |
+| [Xbox](./xbox) | Xbox / Xbox Live / Game Pass / xCloud | [Raw](https://raw.githubusercontent.com/talltze/rule/main/xbox) |
 
 ### Core & Infrastructure / 基础服务
 
