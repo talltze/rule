@@ -59,6 +59,7 @@ Raw base URL: https://raw.githubusercontent.com/talltze/rule/main/<file>
 | [Google](./google) | Google Services | [Raw](https://raw.githubusercontent.com/talltze/rule/main/google) |
 | [GitHub](./github) | GitHub | [Raw](https://raw.githubusercontent.com/talltze/rule/main/github) |
 | [Cloudflare](./cloudflare) | Cloudflare | [Raw](https://raw.githubusercontent.com/talltze/rule/main/cloudflare) |
+| [`speedtest`](./speedtest) | Speedtest by Ookla (Video Test & Downdetector) | [Raw](https://raw.githubusercontent.com/talltze/rule/main/speedtest) |
 
 ### Custom & Utility / 专项规则
 

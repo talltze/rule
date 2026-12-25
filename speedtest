@@ -1,9 +1,16 @@
-# Speedtest by Ookla 分流规则
+# NAME: Speedtest
+# DESCRIPTION: Speedtest by Ookla (含视频测速与 Downdetector)
+# UPDATED: 2026-12
+
 DOMAIN-KEYWORD,speedtest
 DOMAIN-SUFFIX,ookla.com
 DOMAIN-SUFFIX,ooklaserver.net
 DOMAIN-SUFFIX,speedtest.net
 DOMAIN-SUFFIX,speedtestcustom.com
+DOMAIN-SUFFIX,stvidtest.net
+DOMAIN-SUFFIX,downdetector.com
+DOMAIN-SUFFIX,downdetectorapi.com
+DOMAIN-SUFFIX,cellrebel.com
 DOMAIN-SUFFIX,cdnst.net
 DOMAIN-SUFFIX,cellmaps.com
 DOMAIN-SUFFIX,ekahau.com
