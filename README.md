@@ -37,6 +37,8 @@ Raw base URL: https://raw.githubusercontent.com/talltze/rule/main/<file>
 | [YouTube](./youtube) | YouTube | [Raw](https://raw.githubusercontent.com/talltze/rule/main/youtube) |
 | [YouTubeMusic](./youtubemusic) | YouTube Music | [Raw](https://raw.githubusercontent.com/talltze/rule/main/youtubemusic) |
 | [Netflix](./netflix) | Netflix | [Raw](https://raw.githubusercontent.com/talltze/rule/main/netflix) |
+| [PrimeVideo](./primevideo) | Amazon Prime Video | [Raw](https://raw.githubusercontent.com/talltze/rule/main/primevideo) |
+| [Disney+](./disney) | Disney+ / Star+ / Hotstar | [Raw](https://raw.githubusercontent.com/talltze/rule/main/disney) |
 | [Spotify](./spotify) | Spotify | [Raw](https://raw.githubusercontent.com/talltze/rule/main/spotify) |
 | [TikTok](./tiktok) | TikTok | [Raw](https://raw.githubusercontent.com/talltze/rule/main/tiktok) |
 | [Meta](./meta) | Meta / Facebook / Instagram / Threads / WhatsApp | [Raw](https://raw.githubusercontent.com/talltze/rule/main/meta) |
