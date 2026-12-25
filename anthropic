@@ -22,6 +22,7 @@ DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,cdn.usefathom.com
+DOMAIN,o1158394.ingest.us.sentry.io
 
 # --- 4. Cloudflare Turnstile 人机校验（按需保留）---
 # 若网页/App 反复弹出人机验证，保持启用；
