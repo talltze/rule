@@ -68,6 +68,7 @@ Raw base URL: https://raw.githubusercontent.com/talltze/rule/main/<file>
 | [Antisnapback](./antisnapback) | Anti-Snapback / 防止定位或区服回弹 | [Raw](https://raw.githubusercontent.com/talltze/rule/main/antisnapback) |
 | [DouYinAPI](./douyinapi) | DouYin API | [Raw](https://raw.githubusercontent.com/talltze/rule/main/douyinapi) |
 | [XiaoHongShuAPI](./xiaohongshuapi) | XiaoHongShu API | [Raw](https://raw.githubusercontent.com/talltze/rule/main/xiaohongshuapi) |
+| [TieBaAPI](./tiebaapi) | TieBa API | [Raw](https://raw.githubusercontent.com/talltze/rule/main/tiebaapi) |
 
 ---
 
