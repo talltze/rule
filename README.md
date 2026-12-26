@@ -1,7 +1,7 @@
 # Rule
 
-自用精简网络分流规则集，兼容 **Loon**、**Clash / Mihomo** 与 **Surge**。  
-Curated, traffic-verified proxy rulesets compatible with **Loon**, **Clash / Mihomo**, and **Surge**.
+自用精简 **Loon** 专用网络分流规则集，面向 `Loon 3.5.3+`。  
+Curated, traffic-verified proxy rulesets exclusively for **Loon** (`3.5.3+`).
 
 ---
 
@@ -9,11 +9,11 @@ Curated, traffic-verified proxy rulesets compatible with **Loon**, **Clash / Mih
 
 ```text
 rule/
-└── <name>   # 单个服务或场景的纯文本 classical 规则文件（按真实抓包去重精简）
+└── <name>   # 单个服务或场景的纯文本 Loon 规则文件（按真实抓包去重精简）
 ```
 
 - 全部规则按高频使用场景与真实抓包维护，避免臃肿上游全量堆砌。
-- 采用无后缀纯文本经典格式（`DOMAIN` / `DOMAIN-SUFFIX` / `DOMAIN-KEYWORD` / `IP-CIDR` 等），可直接作为远程规则集订阅。
+- 采用无后缀纯文本规则格式（`DOMAIN` / `DOMAIN-SUFFIX` / `DOMAIN-WILDCARD` / `DOMAIN-KEYWORD` / `IP-CIDR` / `IP-ASN` 等），可直接作为 Loon 远程规则集订阅。
 
 ---
 
@@ -21,30 +21,18 @@ rule/
 
 Raw base URL: `https://raw.githubusercontent.com/talltze/rule/main/<file>`
 
-### Loon
+在 Loon 的 **配置 → 分流规则 → 远程规则** 中添加对应 Raw 链接，或在配置文件 `[Remote Rule]` 段中引用：
 
 ```ini
 [Remote Rule]
 https://raw.githubusercontent.com/talltze/rule/main/<file>, policy=<Policy>, tag=<Tag>, enabled=true
 ```
 
-### Clash / Mihomo
-
-```yaml
-rule-providers:
-  <name>:
-    type: http
-    behavior: classical
-    format: text
-    interval: 86400
-    url: "https://raw.githubusercontent.com/talltze/rule/main/<file>"
-    path: ./rule_providers/<file>.txt
-```
-
 ### Notes / 通用说明
 
+- **版本要求**：部分规则使用 `DOMAIN-WILDCARD`，建议在 `Loon 3.5.3 (Build 1008)+` 中使用。
 - **优先级排序**：细分服务规则与直连/CDN 例外规则应放在更宽泛的主规则上方；IP 类规则应放在所有域名规则之后。
-- **兼容性**：单文件规则不内嵌策略名，由客户端订阅时按需绑定 `DIRECT`、`REJECT` 或自定义策略组。
+- **策略绑定**：单文件规则不内嵌策略名，订阅时按需绑定 `DIRECT`、`REJECT` 或自定义策略组。
 
 ---
 
