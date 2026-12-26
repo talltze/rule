@@ -69,6 +69,7 @@ Raw base URL: https://raw.githubusercontent.com/talltze/rule/main/<file>
 | File | Description | Raw |
 | :--- | :--- | :--- |
 | [Antisnapback](./antisnapback) | Anti-Snapback / 防止定位或区服回弹 | [Raw](https://raw.githubusercontent.com/talltze/rule/main/antisnapback) |
+| [DouYinCN](./douyincn) | DouYin Media & BGM Direct (Place above DouYinAPI) | [Raw](https://raw.githubusercontent.com/talltze/rule/main/douyincn) |
 | [DouYinAPI](./douyinapi) | DouYin API | [Raw](https://raw.githubusercontent.com/talltze/rule/main/douyinapi) |
 | [XiaoHongShuAPI](./xiaohongshuapi) | XiaoHongShu API | [Raw](https://raw.githubusercontent.com/talltze/rule/main/xiaohongshuapi) |
 
