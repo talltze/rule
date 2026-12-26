@@ -1,9 +1,12 @@
-# NAME: DouYin
-# DESCRIPTION: 抖音视频、图片、BGM 音频与静态资源直连规则（须排在 DouYinAPI 上方，防止大流量媒体走代理，且不影响评论 IP）
+# NAME: ByteDanceCN
+# DESCRIPTION: 字节跳动 / 抖音视频、图片、BGM 音频、本地生活（抖省省）与静态资源直连规则（须排在 DouYinAPI 上方，不影响评论 IP）
 # UPDATED: 2026-12
 
-# === 挂在 amemv.com 下的 BGM 音频流（优先直连，避免走 DouYin 代理）===
+# === 挂在 amemv.com / douyin.com / zijieapi.com 下的媒体、本地生活与资源更新（优先直连）===
 DOMAIN-KEYWORD,awememusic
+DOMAIN,life.douyin.com
+DOMAIN-KEYWORD,life5-normal
+DOMAIN,gecko.zijieapi.com
 
 # === 视频、直播、图片与静态资源 CDN ===
 DOMAIN-SUFFIX,douyinvod.com
