@@ -1,0 +1,17 @@
+# NAME: DouYinCN
+# DESCRIPTION: 抖音视频、图片、BGM 音频与静态资源直连规则（须排在 DouYinAPI 上方，防止大流量媒体走代理，且不影响评论 IP）
+# UPDATED: 2026-12
+
+# === 挂在 amemv.com 下的 BGM 音频流（优先直连，避免走 DouYin 代理）===
+DOMAIN-KEYWORD,awememusic
+
+# === 视频、直播、图片与静态资源 CDN ===
+DOMAIN-SUFFIX,douyinvod.com
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN-SUFFIX,douyinstatic.com
+DOMAIN-SUFFIX,douyincdn.com
+DOMAIN-SUFFIX,zjcdn.com
+DOMAIN-SUFFIX,byteimg.com
+DOMAIN-SUFFIX,bytednsdoc.com
+DOMAIN-SUFFIX,bytegecko.com
+DOMAIN-SUFFIX,byteeffecttos.com
