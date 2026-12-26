@@ -9,6 +9,10 @@ DOMAIN,life.douyin.com
 DOMAIN-KEYWORD,life5-normal
 DOMAIN,gecko.zijieapi.com
 DOMAIN-KEYWORD,gecko5-
+DOMAIN,mon.zijieapi.com
+DOMAIN,keyhub.zijieapi.com
+DOMAIN,timon.zijieapi.com
+DOMAIN,vcs.zijieapi.com
 
 # === 汽水音乐 & 开放平台（直连防海外版权限制与绕路）===
 DOMAIN,beta-luna.douyin.com
