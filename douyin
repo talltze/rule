@@ -1,4 +1,4 @@
-# NAME: DouYinCN
+# NAME: DouYin
 # DESCRIPTION: 抖音视频、图片、BGM 音频与静态资源直连规则（须排在 DouYinAPI 上方，防止大流量媒体走代理，且不影响评论 IP）
 # UPDATED: 2026-12
 
