@@ -2,17 +2,13 @@
 # DESCRIPTION: 挂在 DouYinAPI 根域名下的字节直连例外规则（须排在 DouYinAPI 上方；其余独立 CDN 交给 CN_Domestic / CN_IP 兜底直连）
 # UPDATED: 2026-12
 
-# === 挂在 amemv.com / douyin.com / zijieapi.com 下的 BGM、抖省省与资源更新（优先直连）===
+# === 挂在 amemv.com / douyin.com / zijieapi.com 下的 BGM、抖省省与 Gecko 资源包（优先直连）===
 DOMAIN-KEYWORD,awememusic
 DOMAIN-KEYWORD,local-services
 DOMAIN,life.douyin.com
 DOMAIN-KEYWORD,life5-normal
 DOMAIN,gecko.zijieapi.com
 DOMAIN-KEYWORD,gecko5-
-DOMAIN,mon.zijieapi.com
-DOMAIN,keyhub.zijieapi.com
-DOMAIN,timon.zijieapi.com
-DOMAIN,vcs.zijieapi.com
 
 # === 汽水音乐 & 开放平台（挂在 douyin.com 下，直连防海外版权限制与绕路）===
 DOMAIN,beta-luna.douyin.com
