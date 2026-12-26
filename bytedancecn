@@ -1,12 +1,20 @@
 # NAME: ByteDanceCN
-# DESCRIPTION: 字节跳动 / 抖音视频、图片、BGM 音频、本地生活（抖省省）与静态资源直连规则（须排在 DouYinAPI 上方，不影响评论 IP）
+# DESCRIPTION: 字节跳动 / 抖音视频、图片、BGM 音频、本地生活（抖省省）、汽水音乐与静态资源直连规则（须排在 DouYinAPI 上方，不影响评论 IP）
 # UPDATED: 2026-12
 
 # === 挂在 amemv.com / douyin.com / zijieapi.com 下的媒体、本地生活与资源更新（优先直连）===
 DOMAIN-KEYWORD,awememusic
+DOMAIN-KEYWORD,local-services
 DOMAIN,life.douyin.com
 DOMAIN-KEYWORD,life5-normal
 DOMAIN,gecko.zijieapi.com
+
+# === 汽水音乐（直连防海外版权限制与绕路）===
+DOMAIN,beta-luna.douyin.com
+DOMAIN,music.douyin.com
+DOMAIN,qishui.douyin.com
+DOMAIN,im-open.douyin.com
+DOMAIN,webcast-open.douyin.com
 
 # === 视频、直播、图片与静态资源 CDN ===
 DOMAIN-SUFFIX,douyinvod.com
@@ -20,6 +28,7 @@ DOMAIN-SUFFIX,idouyincdn.com
 DOMAIN-SUFFIX,douyinliving.com
 DOMAIN-SUFFIX,zjcdn.com
 DOMAIN-SUFFIX,byteimg.com
+DOMAIN-SUFFIX,bytemaimg.com
 DOMAIN-SUFFIX,bytednsdoc.com
 DOMAIN-SUFFIX,bytegecko.com
 DOMAIN-SUFFIX,byteeffecttos.com
