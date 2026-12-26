@@ -1,6 +1,10 @@
+# NAME: DouYinAPI
+# DESCRIPTION: 抖音评论、社交、调度与风控核心 API（配合上方 DouYin 直连规则使用；收窄 snssdk 避免误伤豆包/剪映等其他字节应用）
+# UPDATED: 2026-12
+
 DOMAIN-SUFFIX,amemv.com
-DOMAIN-SUFFIX,snssdk.com
 DOMAIN-SUFFIX,zijieapi.com
 DOMAIN-SUFFIX,douyin.com
 DOMAIN-SUFFIX,iesdouyin.com
-DOMAIN-SUFFIX,ecombdapi.com
+DOMAIN,aweme.snssdk.com
+DOMAIN,is.snssdk.com
