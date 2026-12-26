@@ -35,7 +35,6 @@ DOMAIN-SUFFIX,1e100.net
 DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 DOMAIN-SUFFIX,googlezip.net
 DOMAIN-SUFFIX,recaptcha.net
-DOMAIN-SUFFIX,pki.goog
 
 # === 3. Gmail、Android、Chrome 与 Play ===
 DOMAIN-SUFFIX,gmail.com

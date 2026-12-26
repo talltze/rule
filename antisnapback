@@ -1,7 +1,0 @@
-#!name=iReloc Anti-Snapback
-#!desc=Block Apple Wi-Fi/Cell location verification domains (gs-loc) to stabilize long-distance virtual GPS without breaking Apple Maps.
-
-[Rule]
-DOMAIN-SUFFIX,gs-loc.apple.com,REJECT
-DOMAIN-SUFFIX,gs-loc-cn.apple.com,REJECT
-DOMAIN-KEYWORD,gs-loc,REJECT
