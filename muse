@@ -11,6 +11,7 @@ DOMAIN-SUFFIX,ecto1.ai
 # === Meta AI 边缘 API 与云端虚拟机 (CVM) ===
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,metaaiusercontent.com
 
 # === 精确认证与 Graph 接口（抢在下方 Meta 的 meta.com 之前命中）===
 DOMAIN,auth.meta.com
