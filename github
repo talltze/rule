@@ -16,6 +16,8 @@ DOMAIN-SUFFIX,githubstatus.com
 DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN-SUFFIX,githubnext.com
 DOMAIN-SUFFIX,githubpreview.dev
+DOMAIN-SUFFIX,ghe.com
+DOMAIN-SUFFIX,github.ai
 DOMAIN-SUFFIX,ghcr.io
 DOMAIN-SUFFIX,git.io
 DOMAIN-SUFFIX,dependabot.com
