@@ -36,6 +36,13 @@ https://raw.githubusercontent.com/talltze/rule/main/<file>, policy=<Policy>, tag
 
 ---
 
+## Contributors / 贡献者
+
+- **[talltze](https://github.com/talltze)** — Ruleset curation & maintenance / 规则集维护
+- **[Gemini](https://github.com/apps/gemini-code-assist)** (`gemini-code-assist[bot]`) — AI-assisted curation & verification / AI 协同整理与校验
+
+---
+
 ## Disclaimer / 免责声明
 
 - 本仓库所有规则集仅供个人学习与网络分流测试，请勿用于任何商业用途。
