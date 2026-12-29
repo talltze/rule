@@ -9,12 +9,15 @@ DOMAIN-SUFFIX,facebook.net
 DOMAIN-SUFFIX,fb.com
 DOMAIN-SUFFIX,fb.me
 DOMAIN-SUFFIX,fb.gg
+DOMAIN-SUFFIX,fb.watch
 DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbcdn.com
 DOMAIN-SUFFIX,fbsbx.com
 DOMAIN-SUFFIX,fbpigeon.com
 DOMAIN-SUFFIX,fbaddins.com
 DOMAIN-SUFFIX,fbworkmail.com
 DOMAIN-SUFFIX,facebookmail.com
+DOMAIN-SUFFIX,metamail.com
 DOMAIN-SUFFIX,messenger.com
 DOMAIN-SUFFIX,m.me
 DOMAIN-SUFFIX,accountkit.com
@@ -41,11 +44,12 @@ DOMAIN-SUFFIX,whatsapp.org
 DOMAIN-SUFFIX,whatsappbrand.com
 
 # === Meta 官网、账户中心与 Quest / Oculus ===
-# 因为 Muse 排在上方，auth.meta.com 与 meta.graph.meta.com 会先命中 Muse，不会冲突
+# 因为 Muse 排在上方，auth.meta.com 与 graph.meta.com 会先命中 Muse，不会冲突
 DOMAIN-SUFFIX,meta.com
 DOMAIN-SUFFIX,oculus.com
 DOMAIN-SUFFIX,oculuscdn.com
 DOMAIN-SUFFIX,oculusvr.com
+DOMAIN-SUFFIX,ocul.us
 DOMAIN-SUFFIX,workplace.com
 
 # === Meta 官方 ASN 直连 IP 兜底（可选，默认注释以防误吸 Muse 的纯 IP 连接）===
