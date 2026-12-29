@@ -35,3 +35,6 @@ DOMAIN,github-com.s3.amazonaws.com
 DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
 DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
 DOMAIN,github-production-repository-file-5c1aeb.s3.amazonaws.com
+
+# === Actions 产物与日志（Azure Blob）===
+DOMAIN-WILDCARD,productionresultssa*.blob.core.windows.net
