@@ -1,24 +1,30 @@
 # NAME: Muse
-# DESCRIPTION: Meta Muse / Hatch / Meta AI (与 Meta 社交生态隔离)
+# DESCRIPTION: Meta Muse / Hatch / Meta AI / Llama (与 Meta 社交生态及通用 AI 兜底隔离)
 # UPDATED: 2026-12
-# NOTE: 务必排在 Meta 规则上方
+# NOTE: 务必排在 AI 与 Meta 规则上方
 
-# === Muse 核心与客户端 ===
+# === Muse 核心、客户端与产物托管 (Vercel 专属集群) ===
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,museai.com
 DOMAIN-SUFFIX,ecto1.ai
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN-SUFFIX,vibes.ai
 
-# === Meta AI 边缘 API 与云端虚拟机 (CVM) ===
+# === Meta AI 边缘 API、云端虚拟机 (CVM) 与 Llama 生态 ===
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,aidemos.meta.com
+DOMAIN,imagine.meta.com
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,llamameta.net
+DOMAIN,ai.developer.meta.com
+DOMAIN,llama.developer.meta.com
 
 # === 精确认证与 Graph 接口（抢在下方 Meta 的 meta.com 之前命中）===
 DOMAIN,auth.meta.com
-DOMAIN,meta.graph.meta.com
-DOMAIN,ar.graph.meta.com
-DOMAIN,ep7.facebook.com
+DOMAIN-SUFFIX,graph.meta.com
 
 # === Meta OHTTP 隐私网关与中继 (Fastly) ===
-DOMAIN,meta-ohttp-config-prod.fastly-edge.com
-DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+DOMAIN-WILDCARD,meta-ohttp-*.fastly-edge.com
